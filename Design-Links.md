@@ -8,4 +8,4 @@
 [https://pages.18f.gov/content-guide/](https://pages.18f.gov/content-guide/)
 <br><br>
 <b>Usability.gov:</b><br>
-[https://www.usability.gov/how-to-and-tools/methods/scenarios.html](https://www.usability.gov/how-to-and-tools/methods/scenarios.html)
+[https://www.usability.gov/](https://www.usability.gov/)
