@@ -6,7 +6,7 @@
 
 ***
 
-**Research and Analysis**
+**Research and Analysis (February 9-15, 2017)**
 
 - Conduct field studies
     - Look at competitive offerings (February 9, 2017)
@@ -19,7 +19,7 @@
 ***
 
 
-**Design**
+**Design (February 16-24)**
 
 - Brainstorming
 - Initial design (February 16-17)
@@ -33,7 +33,7 @@
 
 ***
 
-**Handoff for Development**
+**Handoff for Development (Dev Support Until Complete)**
 
 - Create assets for development team
 - Retest usability asap
