@@ -8,7 +8,7 @@
 
 # Analysis & Insights
 
-**User Interview participants:**<br>
+**User Interview participants:**<br><br>
 Uma Deshmukh (auth user)<br>
 Neil Magnuson (auth user)<br><br>
 Phil Kan (admin user)<br>
