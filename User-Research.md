@@ -14,6 +14,11 @@ Uma Deshmukh (auth user):<br>
 <br><br>
 Neil Magnuson (auth user):<br>
 [nmagnuson@KPMG.com](mailto:nmagnuson@KPMG.com>)
+Keven Star (auth user):<br>
+[kstar@KPMG.com](kstar@KPMG.com)
+<br><br>
+Dale Jablonski(admin user):<br>
+[djablonsky@kpmg.com](djablonsky@kpmg.com)
 <br><br>
 Phil Kan (admin user):<br>
 [pmkan@KPMG.com](mailto:pmkan@KPMG.com)
