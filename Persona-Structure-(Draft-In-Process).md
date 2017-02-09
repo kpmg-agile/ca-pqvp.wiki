@@ -1,12 +1,12 @@
 - Defining Attribute
-- Background/Occupation
-- Years at Organization
 - How much have they used various technology
     - Software
         - Websites
         - Buying Behavior
+           - How many purchases per year
     - Hardware
         - Desktop
+        - Tablets
         - Mobile
         - Wearables
 - Their goals
