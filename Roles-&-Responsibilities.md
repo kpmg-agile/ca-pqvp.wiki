@@ -1,4 +1,4 @@
-1. Product Manager - Ben
+1. Product Manager - Ben (Ajay informed)
 2. Technical Architect – Rob
 3. Interaction Designer/User Researcher/Usability Tester - Ryan (Users: Phil, Uma, Krishna, Dale, Keven)
 4. Writer/Content Designer/Content Strategist - Cory
