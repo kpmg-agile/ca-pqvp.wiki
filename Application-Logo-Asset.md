@@ -1,1 +1,1 @@
-![https://lh6.googleusercontent.com/MRUqL_judpE9hk9myiiLnZkssp2I91ueZ9UMfjqLOVM324dzO4NK2dB7JdkK2aDwVjLJZ3ndWWyL44o=w1577-h835-rw](https://lh6.googleusercontent.com/MRUqL_judpE9hk9myiiLnZkssp2I91ueZ9UMfjqLOVM324dzO4NK2dB7JdkK2aDwVjLJZ3ndWWyL44o=w1577-h835-rw)
+[Link to view logo](https://drive.google.com/file/d/0B7bVg2n2__lvRVdYcEtvdXA4UDA/preview)
