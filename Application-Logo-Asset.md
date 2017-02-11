@@ -1,1 +1,0 @@
-[Link to view logo](https://drive.google.com/file/d/0B7bVg2n2__lvRVdYcEtvdXA4UDA/preview)
