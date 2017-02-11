@@ -1,4 +1,1 @@
-[https://assets.adobe.com/link/1cb2a7a7-c312-48d9-60d4-6010c5625c45?section=activity_public](https://assets.adobe.com/link/1cb2a7a7-c312-48d9-60d4-6010c5625c45?section=activity_public)<br>
-*Click full screen icon after navigating to page
-
-![https://scproxy-prod.adobecc.com/api?X-Location=https%3A%2F%2Fcc-us1-prod.adobesc.com%2Fapi%2Fv1%2Fassets%2F7b1e16fe-0093-4dc8-a84a-85832687d472%2Frenditions%2Fjpg%2F1200?&link=1cb2a7a7-c312-48d9-60d4-6010c5625c45](https://scproxy-prod.adobecc.com/api?X-Location=https%3A%2F%2Fcc-us1-prod.adobesc.com%2Fapi%2Fv1%2Fassets%2F7b1e16fe-0093-4dc8-a84a-85832687d472%2Frenditions%2Fjpg%2F1200?&link=1cb2a7a7-c312-48d9-60d4-6010c5625c45)
+![https://scproxy-prod.adobecc.com/api?X-Location=https%3A%2F%2Fcc-us1-prod.adobesc.com%2Fapi%2Fv1%2Fassets%2F07016c89-b07a-44fd-bdfe-33527d6ca8ca%2Frenditions%2Fjpg%2F1200?&link=0293952a-7300-4ebf-4c69-22343bffcc3e](https://scproxy-prod.adobecc.com/api?X-Location=https%3A%2F%2Fcc-us1-prod.adobesc.com%2Fapi%2Fv1%2Fassets%2F07016c89-b07a-44fd-bdfe-33527d6ca8ca%2Frenditions%2Fjpg%2F1200?&link=0293952a-7300-4ebf-4c69-22343bffcc3e)
