@@ -1,6 +1,6 @@
 Magnuson, Neil G, nmagnuson@KPMG.com
 
-Questions for Both Users
+Authorized User
 
 - How comfortable are you with technology in general? (1-10, 10 is Expert)
     - 10, expert
