@@ -14,3 +14,4 @@ Description:
 Service Agreement:
 * Shipping Details
 * Contact Info
+* Rating
