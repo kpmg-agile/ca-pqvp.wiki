@@ -1,17 +1,27 @@
 **Information Architecture:**
 
-Companies have multiple contracts with organizations
+In Short:
+* Companies List Page
+     * Searchable
+     * # of associated contracts by company
+     * location, types of items, etc.
+* Individual Company
+     *# of associated contracts
+          * Contracts List
+               * Contract Details
+
+
+**Details:**
 
 Company
 *Name
-*Address (Nice place for google map)
-* Rating
-* notes around company
-*Contacts
-
-Strategy for this supplier
-* ex. 20% savings
-* improve customer support
+     *Address (Nice place for google map)
+     * Rating
+     * Notes around company
+          * Contacts
+     * Strategy for this supplier
+          * ex. 20% savings
+          * improve customer support
 
 Contracts (This will be a clickable list of contracts)
 * Name of contract
