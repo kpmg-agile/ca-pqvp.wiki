@@ -10,3 +10,7 @@ Company:
 Description:
 * Related Products:
 * Add to Catalog
+
+Service Agreement:
+* Shipping Details
+* Contact Info
