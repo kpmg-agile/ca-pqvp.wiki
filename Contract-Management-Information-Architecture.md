@@ -3,10 +3,10 @@
 * End Date:
 * Auto Renew?
 
-**Company:**
+Company:
 * Value
 * Discount per contract
 
-**Description:**
+Description:
 * Related Products:
 * Add to Catalog
