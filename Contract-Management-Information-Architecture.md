@@ -15,13 +15,13 @@
 
 Company
 *Name
-     *Address (Nice place for google map)
-     * Rating
-     * Notes around company
-          * Contacts
-     * Strategy for this supplier
-          * ex. 20% savings
-          * improve customer support
+*Address (Nice place for google map)
+* Rating
+* Notes around company
+* Contacts
+* Strategy for this supplier
+* ex. 20% savings
+* improve customer support
 
 Contracts (This will be a clickable list of contracts)
 * Name of contract
