@@ -5,6 +5,7 @@
 
 Company:
 * Value
+* Spend threshold
 * Discount per contract
 
 Type of contracts:
