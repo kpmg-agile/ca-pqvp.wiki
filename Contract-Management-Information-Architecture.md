@@ -1,11 +1,16 @@
 **Information Architecture:**
 * Start Date:
-* End Date:
+* End ?Expiration Date:
 * Auto Renew?
 
 Company:
 * Value
 * Discount per contract
+
+Type of contracts:
+* Fixed
+* Variable
+* Reimbursable
 
 Description:
 * Related Products:
