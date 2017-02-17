@@ -1,6 +1,6 @@
-**Information Architecture:**
+# Information Architecture:
 
-In Short:
+**Summary:**
 * Companies List Page
      * Searchable
      * # of associated contracts by company
