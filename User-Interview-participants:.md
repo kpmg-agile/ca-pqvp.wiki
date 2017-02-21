@@ -1,13 +1,3 @@
-# Research Plan
-
-[TODO @ryan]
-
-# Raw Data
-
-[TODO @ryan]
-
-# Analysis & Insights
-
 **User Interview participants:**<br><br>
 Uma Deshmukh (auth user):<br>
 [udeshmukh@KPMG.com](mailto:udeshmukh@KPMG.com)
