@@ -32,7 +32,6 @@ pmkan@KPMG.com
         - Wearables
             - No
 
-Questions for Admin Authorized Users
 
 - Adding items
     - How often do you need to add items?
