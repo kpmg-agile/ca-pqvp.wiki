@@ -6,6 +6,6 @@ POOL4TOOL - Intelligent Procurement Software:
 
 Oracle cloud procurement:
 https://cloud.oracle.com/en_US/procurement-cloud
-
-# Various screen shots of competing systems and inspiration
+<br><br><br>
+# Various screens of competing systems / inspiration
 [View Here](https://drive.google.com/drive/folders/0B7bVg2n2__lvRUoyV3I3akJYRmM?usp=sharing)
