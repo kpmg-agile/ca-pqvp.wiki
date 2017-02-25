@@ -1,5 +1,7 @@
 Per "Attachment 1: PQVP DS-AD Working Prototype and Technical Approach Requirements (2) Technical Approach" we have followed the  US Digital Services Playbook, where applicable, to our approach to building the prototype.
 
+Click the links below to see the different Plays from the US Digital Services Playbook, and how we used them.
+
 #US Digital Services Playbook
 
 1. [Play 1 Understand what people need](https://github.com/kpmg-agile/ca-pqvp/wiki/US-Digital-Services-Playbook-Play-1)
