@@ -21,7 +21,7 @@ The technology decisions we make need to enable development teams to work effici
 > We decided to use Neo4j as our database solution.  We selected it because it is modern, open-source, and saw opportunities to use its graph database characteristics for our prototype.
 
 3. How long does it take for a new team member to start developing?
-> Between adding new team members on Github and Slack, and them setting up their development environment by consulting the[Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md), it takes about a day.
+> Between adding new team members on Github and Slack, and them setting up their development environment by consulting the [Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md), it takes about a day.
 
 
 #US Digital Services Playbook
