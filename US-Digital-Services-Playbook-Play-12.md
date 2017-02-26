@@ -4,18 +4,25 @@ At every stage of a project, we should measure how well our service is working f
 ##Checklist
 - [x] 1. Monitor system-level resource utilization in real time
 > We are using Nagios to monitor system-level resource utilization in real time.
+
 - [x] 2. Monitor system performance in real-time (e.g. response time, latency, throughput, and error rates)
 > We are using Nagios to monitor system performance in real time.
+
 - [x] 3. Ensure monitoring can measure median, 95th percentile, and 98th percentile performance
 > TBD
+
 - [x] 4. Create automated alerts based on this monitoring
 > We are using Nagios to perform automated alerts based on monitoring results.
+
 - [x] 5. Track concurrent users in real-time, and monitor user behaviors in the aggregate to determine how well the service meets user needs
 > We are using Nagios to monitor concurrent users and their behaviors in real time.
+
 - [x] 6. Publish metrics internally
 > TBD
+
 - [x] 7. Publish metrics externally
 > TBD 
+
 - [x] 8. Use an experimentation tool that supports multivariate testing in production
 > TBD
 
