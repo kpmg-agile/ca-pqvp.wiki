@@ -25,7 +25,7 @@ There must be a single product owner who has the authority and responsibility to
 > For the purposes of this prototype no organizational changes were required.
 
 3. What does it take for the product owner to add or remove a feature from the service?
-> The Product Owner creates a new issue on the [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) then works with the development team to assign it to a sprint.
+> The Product Owner creates a new issue on the [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) then works with the development team to assign it to a sprint based on priority and complexity.
 
 #US Digital Services Playbook
 
