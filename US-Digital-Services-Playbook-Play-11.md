@@ -4,21 +4,42 @@ Our digital services have to protect sensitive information and keep systems secu
 The following checklist provides a starting point, but teams should work closely with their privacy specialist and security engineer to meet the needs of the specific service.
 
 ##Checklist
-1. Contact the appropriate privacy or legal officer of the department or agency to determine whether a System of Records Notice (SORN), Privacy Impact Assessment, or other review should be conducted
-2. Determine, in consultation with a records officer, what data is collected and why, how it is used or shared, how it is stored and secured, and how long it is kept
-3. Determine, in consultation with a privacy specialist, whether and how users are notified about how personal information is collected and used, including whether a privacy policy is needed and where it should appear, and how users will be notified in the event of a security breach
-4. Consider whether the user should be able to access, delete, or remove their information from the service
-5. “Pre-certify” the hosting infrastructure used for the project using FedRAMP
-6. Use deployment scripts to ensure configuration of production environment remains consistent and controllable
+- [ ] 1. Contact the appropriate privacy or legal officer of the department or agency to determine whether a System of Records Notice (SORN), Privacy Impact Assessment, or other review should be conducted
+> Not applicable for this prototype.
+
+- [x] 2. Determine, in consultation with a records officer, what data is collected and why, how it is used or shared, how it is stored and secured, and how long it is kept
+> For the purposes of our prototype, no sensitive information is collected and the database will be refreshed at regular intervals to clear user input information.
+
+- [x] 3. Determine, in consultation with a privacy specialist, whether and how users are notified about how personal information is collected and used, including whether a privacy policy is needed and where it should appear, and how users will be notified in the event of a security breach
+> Due to the limited scope of the prototype, no personal information is collected and a privacy policy was not deemed necessary.
+
+- [x] 4. Consider whether the user should be able to access, delete, or remove their information from the service
+> Due to the limited scope of the prototype, no personal information is collected.
+
+- [x] 5. “Pre-certify” the hosting infrastructure used for the project using FedRAMP
+> KPMG is a certified FedRAMP assessor.
+
+- [x] 6. Use deployment scripts to ensure configuration of production environment remains consistent and controllable
+> As part of our Continuous Integration process, once the technical architect approves and merges a code change to the master branch the code is automatically deployed to the development environment. A similar process, including approval from the Product Owner, is used to automatically deploy a build to the testing and production environments. This is all accomplished using Github, Jenkins, and Docker.
 
 ##Key Questions
 1. Does the service collect personal information from the user? How is the user notified of this collection?
-2. Does it collect more information than necessary? Could the data be used in ways an average user wouldn’t expect?
-3. How does a user access, correct, delete, or remove personal information?
-4. Will any of the personal information stored in the system be shared with other services, people, or partners?
-5. How and how often is the service tested for security vulnerabilities?
-6. How can someone from the public report a security issue?
+> Due to the limited scope of the prototype, no personal information is collected.
 
+2. Does it collect more information than necessary? Could the data be used in ways an average user wouldn’t expect?
+> We designed the prototype to collect only the information necessary to perform its functions.
+
+3. How does a user access, correct, delete, or remove personal information?
+> Due to the limited scope of the prototype, no personal information is collected.
+
+4. Will any of the personal information stored in the system be shared with other services, people, or partners?
+> Due to the limited scope of the prototype, no personal information is collected.
+
+5. How and how often is the service tested for security vulnerabilities?
+> TBD
+
+6. How can someone from the public report a security issue?
+> Not applicable for this prototype.
 
 #US Digital Services Playbook
 
