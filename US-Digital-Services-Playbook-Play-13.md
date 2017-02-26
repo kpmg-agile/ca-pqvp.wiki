@@ -24,10 +24,10 @@ When we collaborate in the open and publish our data publicly, we can improve Go
 > Our prototype doesn't require any interfacing with third parties, but the API is documented using RAML and Swagger API if that were needed.
 
 - [x] 8. When appropriate, publish source code of projects or components online
-> The prototype's source code is all publicly available via our Github repository.
+> The prototype's source code is all publicly available via our [Github repository](https://github.com/kpmg-agile/ca-pqvp).
 
 - [x] 9. When appropriate, share your development process and progress publicly
-> The prototype's development progress is all publicly available via our Github repository.
+> The prototype's development progress is all publicly available via our [Github repository](https://github.com/kpmg-agile/ca-pqvp).
 
 ##Key Questions
 1. How are you collecting user feedback for bugs and issues?
@@ -40,7 +40,7 @@ When we collaborate in the open and publish our data publicly, we can improve Go
 > TBD
 
 4. What components are made available to the public as open source?
-> TBD
+> All components are available as open source to the public via our [Github repository](https://github.com/kpmg-agile/ca-pqvp).
 
 5. What datasets are made available to the public?
 > Not applicable for this prototype.
