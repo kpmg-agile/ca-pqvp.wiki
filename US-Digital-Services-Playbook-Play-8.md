@@ -1,15 +1,27 @@
 #Play 8: Choose a Modern Technology Stack
 The technology decisions we make need to enable development teams to work efficiently and enable services to scale easily and cost-effectively. Our choices for hosting infrastructure, databases, software frameworks, programming languages and the rest of the technology stack should seek to avoid vendor lock-in and match what successful modern consumer and enterprise software companies would choose today. In particular, digital services teams should consider using open source, cloud-based, and commodity solutions across the technology stack, because of their widespread adoption and support by successful consumer and enterprise technology companies in the private sector.
 ##Checklist
-1. Choose software frameworks that are commonly used by private-sector companies creating similar services
-2. Whenever possible, ensure that software can be deployed on a variety of commodity hardware types
-3. Ensure that each project has clear, understandable instructions for setting up a local development environment, and that team members can be quickly added or removed from projects
-4. Consider open source software solutions at every layer of the stack
+- [x] 1. Choose software frameworks that are commonly used by private-sector companies creating similar services
+> We are using modern technology and tools per RFI prototype requirements e.g Google's Angular 2.  Consult our [Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md) for more details.
+
+- [x] 2. Whenever possible, ensure that software can be deployed on a variety of commodity hardware types
+> Per the RFI requirements, we used Docker to containerize and make portable our entire application.
+
+- [x] 3. Ensure that each project has clear, understandable instructions for setting up a local development environment, and that team members can be quickly added or removed from projects
+> Consult our [Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md) for details on how to set up a local development environment. Adding new team members is easy as all collaboration and communication are consolidated on Github and Slack.
+
+- [x] 4. Consider open source software solutions at every layer of the stack
+> Per the RFI requirements, we evaluated open source solutions at every layer of the stock and used them wherever possible. Consult our [Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md) for details about the software we used. 
 
 ##Key Questions
 1. What is your development stack and why did you choose it?
+> Consult our [Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md) for these details.
+ 
 2. Which databases are you using and why did you choose them?
+> We decided to use Neo4j as our database solution.  We selected it because it is modern, open-source, and saw opportunities to use its graph database characteristics for our prototype.
+
 3. How long does it take for a new team member to start developing?
+> Between adding new team members on Github and Slack, and them setting up their development environment by consulting the[Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md), it takes about a day.
 
 
 #US Digital Services Playbook
