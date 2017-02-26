@@ -14,30 +14,54 @@ Our services should be deployed on flexible infrastructure, where resources can 
 > Not applicable for this prototype. Due to minimal resource requirements for the prototype, this isn’t necessary.
 
 - [ ] 5. We only pay for resources we use
-> Not applicable for this prototype.
+> We only pay for the Virtual Machines which are running via Microsoft Azure.
 
 - [x] 6. Static assets are served through a content delivery network
-> We only pay for the Virtual Machines which are running via Microsoft Azure.
+> Not applicable for this prototype.
 
 - [ ] 7. Application is hosted on commodity hardware
 > Not applicable for this prototype. The application is hosted on Microsoft Azure.
 
 ##Key Questions
 1. Where is your service hosted?
-> The application is hosted on Microsoft Azure.
+> The application is hosted with Microsoft Azure.
 
 2. What hardware does your service use to run?
+> Using Microsoft Azure for IaaS, the hardware is managed by Microsoft.
+
 3. What is the demand or usage pattern for your service?
+>
+
 4. What happens to your service when it experiences a surge in traffic or load?
+>
+
 5. How much capacity is available in your hosting environment?
+>
+
 6. How long does it take you to provision a new resource, like an application server?
+>
+
 7. How have you designed your service to scale based on demand?
+>
+
 8. How are you paying for your hosting infrastructure (e.g., by the minute, hourly, daily, monthly, fixed)?
+>
+
 9. Is your service hosted in multiple regions, availability zones, or data centers?
+>
+
 10. In the event of a catastrophic disaster to a datacenter, how long will it take to have the service operational?
+>
+
 11. What would be the impact of a prolonged downtime window?
+>
+
 12. What data redundancy do you have built into the system, and what would be the impact of a catastrophic data loss?
+> Due to the limited scope of the prototype, the data set is mocked and can easily be reloaded if necessary.
+
 13. How often do you need to contact a person from your hosting provider to get resources or to fix an issue?
+>
+
 
 
 #US Digital Services Playbook
