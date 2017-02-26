@@ -11,7 +11,7 @@ When we collaborate in the open and publish our data publicly, we can improve Go
 - [ ] 3. Ensure that data from the service is explicitly in the public domain, and that rights are waived globally via an international public domain dedication, such as the “Creative Commons Zero” waiver
 > Not applicable for this prototype.
 
-- [x] 4. Catalog data in the agency’s enterprise data inventory and add any public datasets to the agency’s public data listing
+- [ ] 4. Catalog data in the agency’s enterprise data inventory and add any public datasets to the agency’s public data listing
 > Not applicable for this prototype.
 
 - [x] 5. Ensure that we maintain the rights to all data developed by third parties in a manner that is releasable and reusable at no cost to the public
