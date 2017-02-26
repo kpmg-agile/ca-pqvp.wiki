@@ -1,16 +1,25 @@
 #Play 9: Deploy in a Flexible Hosting Environment
 Our services should be deployed on flexible infrastructure, where resources can be provisioned in real-time to meet spikes in traffic and user demand. Our digital services are crippled when we host them in data centers that market themselves as “cloud hosting” but require us to manage and maintain hardware directly. This outdated practice wastes time, weakens our disaster recovery plans, and results in significantly higher costs.
 ##Checklist
-1. Resources are provisioned on demand
-2. Resources scale based on real-time user demand
-3. Resources are provisioned through an API
-4. Resources are available in multiple regions
-5. We only pay for resources we use
-6. Static assets are served through a content delivery network
-7. Application is hosted on commodity hardware
+- [ ] 1. Resources are provisioned on demand
+> Not applicable for this prototype. On demand resource provisioning isn’t necessary for the prototype.
+- [ ] 2. Resources scale based on real-time user demand
+> Not applicable for this prototype. Scaling is not required for the prototype.
+- [ ] 3. Resources are provisioned through an API
+> Not applicable for this prototype. It’s tied to scaling and so is not necessary for this prototype.
+- [ ] 4. Resources are available in multiple regions
+> Not applicable for this prototype. Due to minimal resource requirements for the prototype, this isn’t necessary.
+- [ ] 5. We only pay for resources we use
+> Not applicable for this prototype.
+- [x] 6. Static assets are served through a content delivery network
+> We only pay for the Virtual Machines which are running via Microsoft Azure.
+- [ ] 7. Application is hosted on commodity hardware
+> Not applicable for this prototype. The application is hosted on Microsoft Azure.
 
 ##Key Questions
 1. Where is your service hosted?
+> The application is hosted on Microsoft Azure.
+
 2. What hardware does your service use to run?
 3. What is the demand or usage pattern for your service?
 4. What happens to your service when it experiences a surge in traffic or load?
