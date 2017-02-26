@@ -34,7 +34,7 @@ We should use an incremental, fast-paced style of software development to reduce
 > For the prototype we had a deadline of less than one month to deliver a minimum viable product and we built the best prototype we could within that time.
 
 2. How long does it take for a production deployment?
->
+> Not including the Product Owner approval that must occur, an automated build, test, and deploy to Production takes about forty minutes.
 
 3. How many days or weeks are in each iteration/sprint?
 > For the prototype we had a deadline of less than one month to deliver a minimum viable product, so our sprints were timed about a week each.
@@ -43,9 +43,10 @@ We should use an incremental, fast-paced style of software development to reduce
 > We used git via Github as our source code version control system.
 
 5. How are bugs tracked and tickets issued? What tool is used?
+> We used the [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) to track features and bugs per the Product Owner's definition.
 
 6. How is the feature backlog managed? What tool is used?
-> We used the [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) to track features and bugs per the Product Owner's definition.
+> We used the [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) to track our product backlog per the Product Owner's definition.
 
 7. How often do you review and reprioritize the feature and bug backlog?
 > We formally reviewed and reprioritized at sprint reviews, but otherwise updated as soon as the product owner identified a reason to reprioritize (e.g. user findings, technical updates).
@@ -54,7 +55,7 @@ We should use an incremental, fast-paced style of software development to reduce
 > We logged user feedback in the Github wiki and as issues on the [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) at the Product Owner's discretion.
 
 9. At each stage of usability testing, which gaps were identified in addressing user needs?
-> TBD
+> Gaps identified during usability testing were promptly added to the [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) at the Product Owner's discretion.
 
 #US Digital Services Playbook
 
