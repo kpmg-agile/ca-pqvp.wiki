@@ -6,7 +6,7 @@ Today, developers write automated scripts that can verify thousands of scenarios
 > As part of our Continuous Integration process, we developed a suite of automated tests that are run with every code check in.
 
 - [x] 2. Create unit and integration tests to verify modules and components
-> As part of our [Definition of Done](https://github.com/kpmg-agile/ca-pqvp/wiki/Definition-Of-Done-(DOD)), unit and integration tests must be checked in with code changes.
+> As part of our [Definition of Done](https://github.com/kpmg-agile/ca-pqvp/wiki/Definition-Of-Done-(DOD)), unit and integration tests must be checked in with code changes. We use Jasmine as the test framework, Karma for unit tests, and Protractor for integration tests (consult the [Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md) for more details).
 
 - [x] 3. Run tests automatically as part of the build process
 > As part of our Continuous Integration process, unit tests are triggered automatically once a developer checks code into their feature branch on Github, and the results of the tests are automatically pushed to a slacker channel for the team to review.
