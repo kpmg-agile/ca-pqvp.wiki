@@ -34,11 +34,13 @@ The TechFAR Handbook provides a detailed explanation of the flexibilities in the
 
 ##Key Questions
 1. What is the scope of the project? What are the key deliverables?
-> For this project, our scope was to deliver a minimum viable p
+> For this project, our key deliverables were to deliver a minimum viable product following the guidelines of Prototype A from the "Attachment 1: PQVP DS-AD Working Prototype and Technical Approach Requirements" and documention of the agile methodology we employed to build it.
 
 2. What are the milestones? How frequent are they?
-3. What are the performance metrics defined in the contract (e.g., response time, system uptime, time period to address priority issues)?
+> For the prototype we had a deadline of less than one month to deliver a minimum viable product, but in that one month we planned three, one-week-long sprints to release features and improvements.
 
+3. What are the performance metrics defined in the contract (e.g., response time, system uptime, time period to address priority issues)?
+> Not applicable for this prototype.
 
 #US Digital Services Playbook
 
