@@ -8,8 +8,8 @@ At every stage of a project, we should measure how well our service is working f
 - [x] 2. Monitor system performance in real-time (e.g. response time, latency, throughput, and error rates)
 > We are using Nagios to monitor system performance in real time.
 
-- [x] 3. Ensure monitoring can measure median, 95th percentile, and 98th percentile performance
-> TBD
+- [ ] 3. Ensure monitoring can measure median, 95th percentile, and 98th percentile performance
+> Nagios is capable of monitoring performance in this way, but it was not necessary for this prototype.
 
 - [x] 4. Create automated alerts based on this monitoring
 > We are using Nagios to perform automated alerts based on monitoring results. Nagios can send alerts when critical infrastructure components fail and recover, providing administrators with notice of important events via email, SMS, or custom script.
