@@ -3,16 +3,22 @@ Our services should be deployed on flexible infrastructure, where resources can 
 ##Checklist
 - [ ] 1. Resources are provisioned on demand
 > Not applicable for this prototype. On demand resource provisioning isn’t necessary for the prototype.
+
 - [ ] 2. Resources scale based on real-time user demand
 > Not applicable for this prototype. Scaling is not required for the prototype.
+
 - [ ] 3. Resources are provisioned through an API
 > Not applicable for this prototype. It’s tied to scaling and so is not necessary for this prototype.
+
 - [ ] 4. Resources are available in multiple regions
 > Not applicable for this prototype. Due to minimal resource requirements for the prototype, this isn’t necessary.
+
 - [ ] 5. We only pay for resources we use
 > Not applicable for this prototype.
+
 - [x] 6. Static assets are served through a content delivery network
 > We only pay for the Virtual Machines which are running via Microsoft Azure.
+
 - [ ] 7. Application is hosted on commodity hardware
 > Not applicable for this prototype. The application is hosted on Microsoft Azure.
 
