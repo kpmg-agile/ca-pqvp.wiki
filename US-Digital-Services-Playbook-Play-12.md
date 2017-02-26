@@ -12,19 +12,19 @@ At every stage of a project, we should measure how well our service is working f
 > TBD
 
 - [x] 4. Create automated alerts based on this monitoring
-> We are using Nagios to perform automated alerts based on monitoring results.
+> We are using Nagios to perform automated alerts based on monitoring results. Nagios can send alerts when critical infrastructure components fail and recover, providing administrators with notice of important events via email, SMS, or custom script.
 
 - [x] 5. Track concurrent users in real-time, and monitor user behaviors in the aggregate to determine how well the service meets user needs
-> We are using Nagios to monitor concurrent users and their behaviors in real time.
+> We are using Nagios to monitor concurrent users and their behaviors in real time. Nagios has trending and capacity planning graphs and reports allowing us to identify necessary infrastructure upgrades before failures occur.
 
 - [x] 6. Publish metrics internally
-> TBD
+> Nagios has comprehensive monitoring dashboard for those with access, and reports and alerts for sending metrics to internal users as necessary.
 
 - [x] 7. Publish metrics externally
-> TBD 
+> Nagios has comprehensive monitoring dashboard for those with access, and reports and alerts for sending metrics to external users as necessary.
 
-- [x] 8. Use an experimentation tool that supports multivariate testing in production
-> TBD
+- [ ] 8. Use an experimentation tool that supports multivariate testing in production
+> Not applicable for his prototype.
 
 ##Key Questions
 1. What are the key metrics for the service?
