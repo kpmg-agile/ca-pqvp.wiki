@@ -12,7 +12,7 @@ We must begin digital projects by exploring and pinpointing the needs of the peo
 > We used periodic usability testing sessions to make refinements to the user stories and designs.
 
 - [x]  4. Document the findings about user goals, needs, behaviors, and preferences
-> We documented the user interviews on our Github wiki ([#1](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231-(Auth))/[#2](https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232-(Admin))/[#3](https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233-(Auth))/[#4](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%234-(Admin))) and logged usability testing comments as [Github Issues](https://github.com/kpmg-agile/ca-pqvp/issues).
+> We documented the user interviews on our Github wiki ([#1](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231-(Auth))/[#2](https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232-(Admin))/[#3](https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233-(Auth))/[#4](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%234-(Admin))) and logged usability testing comments as [Github Issues](https://github.com/kpmg-agile/ca-pqvp/issues) per the Product Owner's review.
 
 - [x]  5. Share findings with the team and agency leadership
 > Findings from users were shared in the next day's daily scrum meeting and then added to the [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) per the Product Owner's review.
@@ -25,14 +25,28 @@ We must begin digital projects by exploring and pinpointing the needs of the peo
 
 ##Key Questions
 1. Who are your primary users?
-2. What user needs will this service address?
-3. Why does the user want or need this service?
-4. Which people will have the most difficulty with the service?
-5. Which research methods were used?
-6. What were the key findings?
-7. How were the findings documented?
-8. How often are you testing with real people?
+> Our primary users have one of two roles (1) Authorized User and (2) Authorized Administrative User. 
 
+2. What user needs will this service address?
+> Generally speaking the Authorized User will use the system to procure new software and hardware, and the Authorized Administrative User will use the system to manage the software and hardware is available to Authorized Users.
+
+3. Why does the user want or need this service?
+> This service will allow Authorized Users to make better decisions about the items they procure and maximize the value of money spent on procurements.  For Authorized Administrative Users this will allow easier management of the procurement catalog and an improved understanding of the performance of existing contracts.
+
+4. Which people will have the most difficulty with the service?
+> People with minimal experience with computers, tablets, and smartphones.
+
+5. Which research methods were used?
+> We used User Interviews, User Personas, Competitive Analysis, and Usability Testing as part of our [Design Plan](https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Plan).
+
+6. What were the key findings?
+> Users wanted a simpler, modern design with the features of popular shopping sites (like Amazon.com).
+
+7. How were the findings documented?
+> We documented the user interviews on our Github wiki ([#1](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231-(Auth))/[#2](https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232-(Admin))/[#3](https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233-(Auth))/[#4](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%234-(Admin))) and logged usability testing comments as [Github Issues](https://github.com/kpmg-agile/ca-pqvp/issues) per the Product Owner's review.
+
+8. How often are you testing with real people?
+> For this prototype we were able to have users test about 1-2 times per week.
 
 #US Digital Services Playbook
 
