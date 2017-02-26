@@ -3,13 +3,13 @@ Today, developers write automated scripts that can verify thousands of scenarios
 
 ##Checklist
 - [x] 1. Create automated tests that verify all user-facing functionality
-> As part of our Continuous Integration process, we developed a suite of automated tests that are run with every code check in.
+> TBD
 
 - [x] 2. Create unit and integration tests to verify modules and components
 > As part of our [Definition of Done](https://github.com/kpmg-agile/ca-pqvp/wiki/Definition-Of-Done-(DOD)), unit and integration tests must be checked in with code changes. We use Jasmine as the test framework, Karma for unit tests, and Protractor for integration tests (consult the [Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md) for more details).
 
 - [x] 3. Run tests automatically as part of the build process
-> As part of our Continuous Integration process, unit tests are triggered automatically once a developer checks code into their feature branch on Github, and the results of the tests are automatically pushed to a slacker channel for the team to review.
+> As part of our Continuous Integration process, unit tests are triggered automatically once a developer checks code into their feature branch on Github, and the results of the build pipeline are automatically pushed to a slack channel for the team to review.
 
 - [x] 4. Perform deployments automatically with deployment scripts, continuous delivery services, or similar techniques
 > As part of our Continuous Integration process, once the technical architect approves and merges a code change to the master branch the code is automatically deployed to the development environment. A similar process, including approval from the Product Owner, is used to automatically deploy a build to the testing and production environments. This is all accomplished using Github, Jenkins, and Docker.
@@ -22,7 +22,7 @@ Today, developers write automated scripts that can verify thousands of scenarios
 > TBD
 
 2. How long does it take to build, test, and deploy a typical bug fix?
-> TBD
+> Not including the Technical Architect approval that must occur, an automated build, test, and deploy to Development Environment takes about forty minutes.
 
 3. How long does it take to build, test, and deploy a new feature into production?
 > Not including the Product Owner approval that must occur, an automated build, test, and deploy to Production takes about forty minutes.
