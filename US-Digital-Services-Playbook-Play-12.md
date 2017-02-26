@@ -2,14 +2,22 @@
 At every stage of a project, we should measure how well our service is working for our users. This includes measuring how well a system performs and how people are interacting with it in real-time. Our teams and agency leadership should carefully watch these metrics to find issues and identify which bug fixes and improvements should be prioritized. Along with monitoring tools, a feedback mechanism should be in place for people to report issues directly.
 
 ##Checklist
-1. Monitor system-level resource utilization in real time
-2. Monitor system performance in real-time (e.g. response time, latency, throughput, and error rates)
-3. Ensure monitoring can measure median, 95th percentile, and 98th percentile performance
-4. Create automated alerts based on this monitoring
-5. Track concurrent users in real-time, and monitor user behaviors in the aggregate to determine how well the service meets user needs
-6. Publish metrics internally
-7. Publish metrics externally
-8. Use an experimentation tool that supports multivariate testing in production
+- [x] 1. Monitor system-level resource utilization in real time
+> We are using Nagios to monitor system-level resource utilization in real time.
+- [x] 2. Monitor system performance in real-time (e.g. response time, latency, throughput, and error rates)
+> We are using Nagios to monitor system performance in real time.
+- [x] 3. Ensure monitoring can measure median, 95th percentile, and 98th percentile performance
+> TBD
+- [x] 4. Create automated alerts based on this monitoring
+> We are using Nagios to perform automated alerts based on monitoring results.
+- [x] 5. Track concurrent users in real-time, and monitor user behaviors in the aggregate to determine how well the service meets user needs
+> We are using Nagios to monitor concurrent users and their behaviors in real time.
+- [x] 6. Publish metrics internally
+> TBD
+- [x] 7. Publish metrics externally
+> TBD 
+- [x] 8. Use an experimentation tool that supports multivariate testing in production
+> TBD
 
 ##Key Questions
 1. What are the key metrics for the service?
