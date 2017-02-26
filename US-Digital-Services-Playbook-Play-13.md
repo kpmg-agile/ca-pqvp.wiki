@@ -2,23 +2,48 @@
 When we collaborate in the open and publish our data publicly, we can improve Government together. By building services more openly and publishing open data, we simplify the public’s access to government services and information, allow the public to contribute easily, and enable reuse by entrepreneurs, nonprofits, other agencies, and the public.
 
 ##Checklist
-1. Offer users a mechanism to report bugs and issues, and be responsive to these reports
-2. Provide datasets to the public, in their entirety, through bulk downloads and APIs (application programming interfaces)
-3. Ensure that data from the service is explicitly in the public domain, and that rights are waived globally via an international public domain dedication, such as the “Creative Commons Zero” waiver
-4. Catalog data in the agency’s enterprise data inventory and add any public datasets to the agency’s public data listing
-5. Ensure that we maintain the rights to all data developed by third parties in a manner that is releasable and reusable at no cost to the public
-6. Ensure that we maintain contractual rights to all custom software developed by third parties in a manner that is publishable and reusable at no cost
-7. When appropriate, create an API for third parties and internal users to interact with the service directly
-8. When appropriate, publish source code of projects or components online
-9. When appropriate, share your development process and progress publicly
+- [x] 1. Offer users a mechanism to report bugs and issues, and be responsive to these reports
+> We used [Github Issues](https://github.com/kpmg-agile/ca-pqvp/issues) to track bugs and issues, and [Github Projects](https://github.com/kpmg-agile/ca-pqvp/projects) to track progress against target sprints.
+
+- [x] 2. Provide datasets to the public, in their entirety, through bulk downloads and APIs (application programming interfaces)
+> Our Prototype's API is documented using RAML and Swagger API.
+
+- [ ] 3. Ensure that data from the service is explicitly in the public domain, and that rights are waived globally via an international public domain dedication, such as the “Creative Commons Zero” waiver
+> Not applicable for this prototype.
+
+- [x] 4. Catalog data in the agency’s enterprise data inventory and add any public datasets to the agency’s public data listing
+> Not applicable for this prototype.
+
+- [x] 5. Ensure that we maintain the rights to all data developed by third parties in a manner that is releasable and reusable at no cost to the public
+> All software developed for this prototype is property of the state per the RFI.
+
+- [x] 6. Ensure that we maintain contractual rights to all custom software developed by third parties in a manner that is publishable and reusable at no cost
+> All software developed for this prototype is property of the state per the RFI.
+
+- [x] 7. When appropriate, create an API for third parties and internal users to interact with the service directly
+> Our prototype doesn't require any interfacing with third parties, but the API is documented using RAML and Swagger API if that were needed.
+
+- [x] 8. When appropriate, publish source code of projects or components online
+> The prototype's source code is all publicly available via our Github repository.
+
+- [x] 9. When appropriate, share your development process and progress publicly
+> The prototype's development progress is all publicly available via our Github repository.
 
 ##Key Questions
 1. How are you collecting user feedback for bugs and issues?
-2. If there is an API, what capabilities does it provide? Who uses it? How is it documented?
-3. If the codebase has not been released under an open source license, explain why.
-4. What components are made available to the public as open source?
-5. What datasets are made available to the public?
+> For the purposes of this prototype, we logged user feedback for bugs and issues directly in our [Github Issues](https://github.com/kpmg-agile/ca-pqvp/issues).
 
+2. If there is an API, what capabilities does it provide? Who uses it? How is it documented?
+> The API is documented using RAML and Swagger API, and is currently only used internally by our prototype. Consult the documentation for more details about the capabilities it provides.
+
+3. If the codebase has not been released under an open source license, explain why.
+> TBD
+
+4. What components are made available to the public as open source?
+> TBD
+
+5. What datasets are made available to the public?
+> Not applicable for this prototype.
 
 #US Digital Services Playbook
 
