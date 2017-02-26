@@ -27,7 +27,7 @@ We should use an incremental, fast-paced style of software development to reduce
 > The entire prototype team has access to the Github repository and issues board.
 
 9. Use code reviews to ensure quality
-> We identified technical architect Robert Levy's code review as part of our definition of done. In addition, additional code reviewers were assigned as necessary during development process.
+> We identified technical architect Robert Levy's code review as part of our [Definition of Done](https://github.com/kpmg-agile/ca-pqvp/wiki/Definition-Of-Done-(DOD)). In addition, additional code reviewers were assigned as necessary during development process.
 
 ##Key Questions
 1. How long did it take to ship the MVP? If it hasn’t shipped yet, when will it?
