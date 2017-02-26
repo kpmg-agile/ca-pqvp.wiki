@@ -2,16 +2,30 @@
 There must be a single product owner who has the authority and responsibility to assign tasks and work elements; make business, product, and technical decisions; and be accountable for the success or failure of the overall service. This product owner is ultimately responsible for how well the service meets needs of its users, which is how a service should be evaluated. The product owner is responsible for ensuring that features are built and managing the feature and bug backlogs.
 
 ##Checklist
-1. A product owner has been identified
-2. All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details
-3. The product owner has a product management background with technical experience to assess alternatives and weigh tradeoffs
-4. The product owner has a work plan that includes budget estimates and identifies funding sources
-5. The product owner has a strong relationship with the contracting officer
+- [x] 1. A product owner has been identified
+> Ben Rogers was identified as our team's Product Owner.
+
+- [x] 2. All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details
+> Product Owner Ben Rogers has full authority to assign tasks and make decisions about features and technical details.
+
+- [x] 3. The product owner has a product management background with technical experience to assess alternatives and weigh tradeoffs
+> Ben Rogers is an experienced consultant and certified scrum master (CSM) with experience as a business analyst, developer, solution architect, and more.
+
+- [ ] 4. The product owner has a work plan that includes budget estimates and identifies funding sources
+> Not applicable for this prototype.
+
+- [ ] 5. The product owner has a strong relationship with the contracting officer
+> Not applicable for this prototype.
 
 ##Key Questions
 1. Who is the product owner?
+> Ben Rogers was identified as our team's Product Owner.
+
 2. What organizational changes have been made to ensure the product owner has sufficient authority over and support for the project?
+> For the purposes of this prototype no organizational changes were required.
+
 3. What does it take for the product owner to add or remove a feature from the service?
+> The Product Owner creates a new issue on the [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) then works with the development team to assign it to a sprint.
 
 #US Digital Services Playbook
 
