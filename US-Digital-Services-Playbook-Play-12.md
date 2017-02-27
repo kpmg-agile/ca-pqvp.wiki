@@ -3,7 +3,7 @@ At every stage of a project, we should measure how well our service is working f
 
 ##Checklist
 - [x] 1. Monitor system-level resource utilization in real time
-> We are using Nagios to monitor system-level resource utilization in real time.
+> We are using Nagios and Azure built-in tools to monitor system-level resource utilization in real time.
 
 - [x] 2. Monitor system performance in real-time (e.g. response time, latency, throughput, and error rates)
 > We are using Nagios to monitor system performance in real time.
@@ -14,8 +14,8 @@ At every stage of a project, we should measure how well our service is working f
 - [x] 4. Create automated alerts based on this monitoring
 > We are using Nagios to perform automated alerts based on monitoring results. Nagios can send alerts when critical infrastructure components fail and recover, providing administrators with notice of important events via email, SMS, or custom script.
 
-- [x] 5. Track concurrent users in real-time, and monitor user behaviors in the aggregate to determine how well the service meets user needs
-> We are using Nagios to monitor concurrent users and their behaviors in real time. Nagios has trending and capacity planning graphs and reports allowing us to identify necessary infrastructure upgrades before failures occur.
+- [ ] 5. Track concurrent users in real-time, and monitor user behaviors in the aggregate to determine how well the service meets user needs
+> TBD
 
 - [x] 6. Publish metrics internally
 > Nagios has comprehensive monitoring dashboard for those with access, and reports and alerts for sending metrics to internal users as necessary.
@@ -24,23 +24,47 @@ At every stage of a project, we should measure how well our service is working f
 > Nagios has comprehensive monitoring dashboard for those with access, and reports and alerts for sending metrics to external users as necessary.
 
 - [ ] 8. Use an experimentation tool that supports multivariate testing in production
-> Not applicable for his prototype.
+> Not applicable for this prototype.
 
 ##Key Questions
 1. What are the key metrics for the service?
-2. How have these metrics performed over the life of the service?
-3. Which system monitoring tools are in place?
-4. What is the targeted average response time for your service? What percent of requests take more than 1 second, 2 seconds, 4 seconds, and 8 seconds?
-5. What is the average response time and percentile breakdown (percent of requests taking more than 1s, 2s, 4s, and 8s) for the top 10 transactions?
-6. What is the volume of each of your service’s top 10 transactions? What is the percentage of transactions started vs. completed?
-7. What is your service’s monthly uptime target?
-8. What is your service’s monthly uptime percentage, including scheduled maintenance? Excluding scheduled maintenance?
-9. How does your team receive automated alerts when incidents occur?
-10. How does your team respond to incidents? What is your post-mortem process?
-11. Which tools are in place to measure user behavior?
-12. What tools or technologies are used for A/B testing?
-13. How do you measure customer satisfaction?
+> Key metrics include Memory, CPU, Latency, etc.
 
+2. How have these metrics performed over the life of the service?
+> Not applicable for this prototype.
+
+3. Which system monitoring tools are in place?
+> We are using Nagios and Azure built-in tools.
+
+4. What is the targeted average response time for your service? What percent of requests take more than 1 second, 2 seconds, 4 seconds, and 8 seconds?
+> TBD for after production test.
+
+5. What is the average response time and percentile breakdown (percent of requests taking more than 1s, 2s, 4s, and 8s) for the top 10 transactions?
+> TBD for after production test.
+
+6. What is the volume of each of your service’s top 10 transactions? What is the percentage of transactions started vs. completed?
+> TBD for after production test.
+
+7. What is your service’s monthly uptime target?
+> 99%
+
+8. What is your service’s monthly uptime percentage, including scheduled maintenance? Excluding scheduled maintenance?
+> Not applicable for prototype.
+
+9. How does your team receive automated alerts when incidents occur?
+> We set up automatic email notifications in Nagios.
+
+10. How does your team respond to incidents? What is your post-mortem process?
+> Not applicable for this prototype. 
+
+11. Which tools are in place to measure user behavior?
+> Not applicable for this prototype.
+
+12. What tools or technologies are used for A/B testing?
+> Not applicable for this prototype.
+
+13. How do you measure customer satisfaction?
+> Not applicable for this prototype.
 
 #US Digital Services Playbook
 
