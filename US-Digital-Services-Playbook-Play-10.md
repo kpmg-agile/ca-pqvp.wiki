@@ -3,50 +3,50 @@ Today, developers write automated scripts that can verify thousands of scenarios
 
 ##Checklist
 - [x] 1. Create automated tests that verify all user-facing functionality
-> We created automated end-to-end tests using Protractor (consult the [Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md) for more details).
+> We have begun creating automated end-to-end user interface tests using Protractor (consult the [Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md) for more details).
 
 - [x] 2. Create unit and integration tests to verify modules and components
-> As part of our [Definition of Done](https://github.com/kpmg-agile/ca-pqvp/wiki/Definition-Of-Done-(DOD)), unit and integration tests must be checked in with code changes. We use Jasmine as the test framework, Karma for unit tests, and Protractor for end-to-end tests (consult the [Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md) for more details).
+> As part of our [Definition of Done](https://github.com/kpmg-agile/ca-pqvp/wiki/Definition-Of-Done-(DOD)), unit and integration tests must be checked in with code changes. We use ESLint for static analysis, Jasmine as the test framework, Karma for running unit tests, Protractor for end-to-end tests, and Istanbul for capturing code coverage (consult the [Development Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md) for more details).  Due to time constraints, the unit tests do not provide the level of code coverage that we would typically like to have.
 
 - [x] 3. Run tests automatically as part of the build process
-> As part of our Continuous Integration process, unit tests are triggered automatically once a developer checks code into their feature branch on Github, and the results of the build pipeline are automatically pushed to a slack channel for the team to review.
+> As part of our Jenkins Continuous Integration process, all of the tests described above are triggered automatically once a developer checks code into their feature branch on Github, and the results of the build pipeline are automatically pushed to a slack channel for the team to review.
 
 - [x] 4. Perform deployments automatically with deployment scripts, continuous delivery services, or similar techniques
-> As part of our Continuous Integration process, once the technical architect approves and merges a code change to the master branch the code is automatically deployed to the development environment. A similar process, including approval from the Product Owner, is used to automatically deploy a build to the testing and production environments. This is all accomplished using Github, Jenkins, and Docker.
+> As part of our Jenkins Continuous Integration process, once the technical architect approves and merges a code change to the master branch, the newly updated master branch is built and automated tests are re-run.  If all tests pass, the new build is automatically deployed to the development environment. A similar process, including approval from the Product Owner, is used to automatically deploy a build to the testing and production environments. This is all accomplished using Github, Jenkins, and Docker.
 
 - [x] 5. Conduct load and performance tests at regular intervals, including before public launch
-> TBD
+> Not necessary for this prototype
 
 ##Key Questions
 1. What percentage of the code base is covered by automated tests?
-> TBD
+> Istanbul is used to measure and report this information.  These reports are captured as a Jenkins artifacts for each build.
 
 2. How long does it take to build, test, and deploy a typical bug fix?
-> Not including the Technical Architect approval that must occur, an automated build, test, and deploy to Development Environment takes about forty minutes.
+> Not including the Technical Architect approval that must occur, an automated build, test, and deploy to Development Environment takes about twenty minutes.
 
 3. How long does it take to build, test, and deploy a new feature into production?
-> Not including the Product Owner approval that must occur, an automated build, test, and deploy to Production takes about forty minutes.
+> Not including the Product Owner approval that must occur, an automated build, test, and deploy to Production takes about twenty minutes.
 
 4. How frequently are builds created?
 > As part of our Continuous Integration process, a build is created every time a developer commits code.
 
 5. What test tools are used?
-> We are using a customized front end that utilizes Jasmine, Karma, and Protractor.
+> We are using a customized front end that utilizes ESLint, Jasmine, Istanbul, Karma, and Protractor.
 
 6. Which deployment automation or continuous integration tools are used?
 > We are using Github, Jenkins, and Docker as the core components of our continuous integration process.
 
 7. What is the estimated maximum number of concurrent users who will want to use the system?
-> TBD
+> Not considered as part of this prototype.
 
 8. How many simultaneous users could the system handle, according to the most recent capacity test?
-> TBD
+> Not evaluated as part of this prototype.
 
 9. How does the service perform when you exceed the expected target usage volume? Does it degrade gracefully or catastrophically?
-> TBD
+> 
 
 10. What is your scaling strategy when demand increases suddenly?
-> TBD
+> The Docker container can be deployed to additional machines and registered with the load balancer & monitoring systems
 
 #US Digital Services Playbook
 
