@@ -27,6 +27,8 @@ We must begin digital projects by exploring and pinpointing the needs of the peo
 1. Who are your primary users?
 > Our primary users have one of two roles (1) Authorized User and (2) Authorized Administrative User. 
 
+### TODO: insert references or perhaps embed images from the persona definitions here
+
 2. What user needs will this service address?
 > Generally speaking the Authorized User will use the system to procure new software and hardware, and the Authorized Administrative User will use the system to manage the software and hardware is available to Authorized Users.
 
