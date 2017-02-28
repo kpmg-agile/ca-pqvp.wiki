@@ -51,7 +51,7 @@ We used an online tool for creating and sharing prototypes of our design (Cycle)
 
 
 **h. Created or used a design style guide and/or a pattern library**
-
+We worked from the standards.gov style guide (https://standards.usa.gov/) in order to comply with Section 508 of the Americans with Disabilities Act and adhere to governmental best pracitces. 
 
 **i. Performed usability tests with people**
 
