@@ -60,7 +60,7 @@ Click the links below to see the different Plays from the US Digital Services Pl
 
 
 **k. Created a prototype that works on multiple devices, and presents a responsive design**
-
+We used Cycle to create prototypes for Computer, Tablet and Phone sized devices. We then tested those designs on various devices including laptop, desktop, iPads and phones. The technical team worked with design to create screens that worked seamlessly across these devices.
 
 **l. Used at least five (5) modern and open-source technologies, regardless of architectural layer (frontend, backend, etc.)**
 
