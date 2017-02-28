@@ -34,7 +34,7 @@ We should use an incremental, fast-paced style of software development to reduce
 > For the prototype we had a deadline of less than one month to deliver a minimum viable product and we built the best prototype we could within that time.
 
 2. How long does it take for a production deployment?
-> Not including the Product Owner approval that must occur, an automated build, test, and deploy to Production takes about forty minutes.
+> Not including the Product Owner approval that must occur, an automated build, test, and deploy to Production takes about twenty minutes.
 
 3. How many days or weeks are in each iteration/sprint?
 > For the prototype we had a deadline of less than one month to deliver a minimum viable product, so our sprints were timed about a week each.
