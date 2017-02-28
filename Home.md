@@ -36,7 +36,7 @@ Click the links below to see the different Plays from the US Digital Services Pl
 
 
 **c. Understood what people needed, by including people in the prototype development and design process**
-
+We used an online tool for creating and sharing prototypes of our design (Cycle). Inline comments, meetings, and conversations drove iterations/improvement. 35 screens were represented within this prototype, with over 150 revisions through our iterative process.
 
 **d. Used at least a minimum of three (3) “user-centric design” techniques and/or tools**
 
