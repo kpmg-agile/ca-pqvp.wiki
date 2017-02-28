@@ -39,7 +39,7 @@ The following checklist provides a starting point, but teams should work closely
 > TBD
 
 6. How can someone from the public report a security issue?
-> Not applicable for this prototype.
+> Not expected for this prototype however GitHub issues and/or Pull Requests may be submitted.
 
 #US Digital Services Playbook
 
