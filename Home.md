@@ -40,7 +40,7 @@ We used an online tool for creating and sharing prototypes of our design (Cycle)
 
 **d. Used at least a minimum of three (3) “user-centric design” techniques and/or tools**
 We used the following design techniques during this project:
-competitive offering analysis, user interviews, user personas, workflows, wireframes/design
+competitive offering analysis, user interviews, user personas, workflows, sitemap, wireframes/design
 
 We used the following design tools during this project:
 Cycle, Sketch, Photoshop, Illustrator
@@ -58,7 +58,11 @@ Cycle, Sketch, Photoshop, Illustrator
 We worked from the standards.gov style guide (https://standards.usa.gov/) in order to comply with Section 508 of the Americans with Disabilities Act and adhere to governmental best practices. 
 
 **i. Performed usability tests with people**
-
+We used Cycle to create a prototype and had users click through it after asking them to complete various tasks. These tasks were divided into 2 groups. 
+1. Authorized Users
+These tasks included buying an item including cart functionality, checking status of item after ordered, checking spend for year
+2. Admin User 
+These tasks included adding an item to the catalog under a contract, editing an existing item in the catalog, usign the dashboard to check the most popular contracts
 
 **j. Used an iterative approach, where feedback informed subsequent work or versions of the prototype**
 Inline comments, meetings, and conversations drove iterations/improvement through the design and development process. 35 screens were represented within the initial prototype, with over 150 revisions through our iterative process. Comments, regular meetings including industry experts and users drove the process.
