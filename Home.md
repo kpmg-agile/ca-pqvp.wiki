@@ -29,71 +29,90 @@ Click the links below to see the different Plays from the US Digital Services Pl
 
 ##Compliance with Requirements
 
-**a. Assigned one (1) leader and gave that person authority and responsibility and held that person accountable for the quality of the prototype submitted**
 
+a. ☒ Assigned one (1) leader and gave that person authority and responsibility and held that person accountable for the quality of the prototype submitted;
+	Product Owner Ben Rogers is the (1) leader.
+b. ☒ Assembled a multidisciplinary and collaborative team that includes, at a minimum, five (5) of the labor categories as identified in Attachment B: PQVP DS-AD Labor Category Descriptions;
+1. Product Manager – Ben Rogers
+2. Technical Architect – Nick Pierce, Sandeep Pedditi, Robert Levy
+3. Interaction Designer/User Researcher/Usability Tester – Ryan Lee
+4. Writer/Content Designer/Content Strategist – Cory Fritzsching, David Wolf
+5. Visual Designer – Ryan Lee
+6. Front End Web Developer – Casey Rayl, Nick Pierce, Robert Levy
+7. Backend Web Developer – Sandeep Pedditi
+8. DevOps Engineer – Chris Robinson, Sikender Mohammed
+9. Security Engineer
+10. Delivery Manager
+11. Agile Coach – Matt Kwong, Ajay Gupta
+12. Business Analyst – Stacy Lee, Simon Chen
+13. Digital Performance Analyst
 
-**b. Assembled a multidisciplinary and collaborative team that includes, at a minimum, five (5) of the labor categories as identified in Attachment B: PQVP DS-AD Labor Category Descriptions**
-
-
-**c. Understood what people needed, by including people in the prototype development and design process**
-We used an online tool for creating and sharing prototypes of our design (Cycle). Inline comments, meetings, and conversations drove iterations/improvement. 35 screens were represented within this prototype, with over 150 revisions through our iterative process.
-
-**d. Used at least a minimum of three (3) “user-centric design” techniques and/or tools**
-We used the following design techniques during this project:
-competitive offering analysis, user interviews, user personas, workflows, sitemap, wireframes/design
-
-We used the following design tools during this project:
-Cycle, Sketch, Photoshop, Illustrator
-
-**e. Used GitHub to document code commits**
-
-
-**f. Used Swagger to document the RESTful API, and provided a link to the Swagger API**
-
-
-**g. Complied with Section 508 of the Americans with Disabilities Act and WCAG 2.0**
-
-
-**h. Created or used a design style guide and/or a pattern library**
-We worked from the standards.gov style guide (https://standards.usa.gov/) in order to comply with Section 508 of the Americans with Disabilities Act and adhere to governmental best practices. 
-
-**i. Performed usability tests with people**
-We used Cycle to create a prototype and had users click through it after asking them to complete various tasks. These tasks were divided into 2 groups. 
-1. Authorized Users
-These tasks included buying an item including cart functionality, checking status of item after ordered, checking spend for year
-2. Admin User 
-These tasks included adding an item to the catalog under a contract, editing an existing item in the catalog, usign the dashboard to check the most popular contracts
-
-**j. Used an iterative approach, where feedback informed subsequent work or versions of the prototype**
-Inline comments, meetings, and conversations drove iterations/improvement through the design and development process. 35 screens were represented within the initial prototype, with over 150 revisions through our iterative process. Comments, regular meetings including industry experts and users drove the process.
-
-**k. Created a prototype that works on multiple devices, and presents a responsive design**
-We used Cycle to create prototypes for computer, tablet, and phone sized devices. We then tested those designs on various devices including laptop, desktop, iPads and phones. The technical team worked with design to create screens that worked seamlessly across these devices.
-
-**l. Used at least five (5) modern and open-source technologies, regardless of architectural layer (frontend, backend, etc.)**
-
-
-**m. Deployed the prototype on an Infrastructure as a Service (IaaS) or Platform as Service (PaaS) provider, and indicated which provider they used**
-
-
-**n. Developed automated unit tests for their code**
-
-
-**o. Setup or used a continuous integration system to automate the running of tests and continuously deployed their code to their IaaS or PaaS provider**
-
-
-**p. Setup or used configuration management**
-
-
-**q. Setup or used continuous monitoring**
-
-
-**r. Deployed their software in an open source container, such as Docker (i.e., utilized operating-system-level virtualization)**
-
-
-**s. Provided sufficient documentation to install and run their prototype on another machine**
-
-
-**t. Prototype and underlying platforms used to create and run the prototype are openly licensed and free of charge**
+c. ☒ Understood what people needed, by including people in the prototype development and design process;
+	Interviewed Krishna Madallapalli, Phillip Kan, and Neil Magnuson as part of design and development process.
+https://github.com/kpmg-agile/ca-pqvp/wiki/User-Research
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-Question-Template
+d. ☒ Used at least a minimum of three (3) “user-centric design” techniques and/or tools;
+	We used multiple “user-centric design” tools including User Interviews, User Stories, User Personas, Workflow Diagrams, KPMG Cycle, and Usability Testing
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Research
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-Question-Template
+	https://github.com/kpmg-agile/ca-pqvp/wiki/Persona-Structure-(Draft-In-Process)
+e. ☒ Used GitHub to document code commits;
+	Our GitHub Repository: https://github.com/kpmg-agile/ca-pqvp
+f. ☒ Used Swagger to document the RESTful API, and provided a link to the Swagger API;
+	Started with RAML but converted to Swagger via a raml2swagger script
+	https://github.com/kpmg-agile/ca-pqvp/pull/71
+g. ☒ Complied with Section 508 of the Americans with Disabilities Act and WCAG 2.0;
+	Incorporated standards from Usability.gov into our design, including Section 508 compliance
+https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Links
+h. ☒ Created or used a design style guide and/or a pattern library;
+	Used a design style guide based on U.S. Web Design Standard, 18F Content Guide, and Usability.gov
+https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Links
+i. ☒ Performed usability tests with people;
+	Planned but TBD.  Ben, we’ll just make this match whatever is put in the technical approach deck.
+	https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Plan
+j. ☒ Used an iterative approach, where feedback informed subsequent work or versions of the prototype;
+	We started with initial wireframes and workflows, moved to a clickable high fidelity design, then to usability testing to source feedback for the next iteration in design/prototype.
+	https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Plan
+k. ☒ Created a prototype that works on multiple devices, and presents a responsive design;
+	Our prototype employs a responsive design that gives a consistent experience between desktop, laptop, tablet, and smartphone devices.
+l. ☒ Used at least five (5) modern2 and open-source technologies, regardless of architectural layer (frontend, backend, etc.);
+	All listed here: https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md
+	But in case we need more…
+Jenkins 2.6.1 – 10/13/2016
+	Nagios 4.2.4 – 12/7/2016
+	Angular 2.4 – 12/20/2016
+	NodeJS 7.5 – 1/31/2017
+	Neo4j 3.0 - 4/26/2016
+	Docker 1.13.1 – 2/8/2017
+	RAML 1.0 – 9/24/2016
+	Cycle 1.4 - ??/??/????
+	Photoshop CC - ??/??/????
+	Illustrator CC - ??/??/????
+m. ☒ Deployed the prototype on an Infrastructure as a Service (IaaS) or Platform as Service (PaaS) provider, and indicated which provider they used;
+	Prototype is deployed on Microsoft Azure in an IaaS configuration.
+n. ☒ Developed automated unit tests for their code;
+	Developed unit tests using Jasmine, Karma, and Protractor.
+o. ☒ Setup or used a continuous integration system to automate the running of tests and continuously deployed their code to their IaaS or PaaS provider;
+	https://github.com/kpmg-agile/ca-pqvp/issues/70
+	We’ve setup a continuous integration system using Jenkins and Github to automatically run tests and deploy code to Azure.  Do we want to brag more about this here?
+p. ☒ Setup or used configuration management;
+	Github was used to track and control changes to the source code.
+q. ☒ Setup or used continuous monitoring;
+	We are using Azure built-in monitoring tools and Nagios for continuous monitoring.
+r. ☒ Deployed their software in an open source container, such as Docker (i.e., utilized operating-system-level virtualization);
+	We are using Docker for operating system-level virtualization.
+s. ☒ Provided sufficient documentation to install and run their prototype on another machine; and
+	We have provided this documentation here:
+https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md
+Do we need to add db config stuff to the dev guide?
+t. ☒ Prototype and underlying platforms used to create and run the prototype are openly licensed and free of charge.
+	Yes, details here:
+https://github.com/kpmg-agile/ca-pqvp/blob/master/DEVGUIDE.md
 
 
