@@ -5,10 +5,10 @@ Our services should be deployed on flexible infrastructure, where resources can 
 > Not applicable for this prototype. On demand resource provisioning isn’t necessary for the prototype.
 
 - [ ] 2. Resources scale based on real-time user demand
-> Not applicable for this prototype. Scaling is not required for the prototype.
+> Not applicable for this prototype. Scaling is not required for the prototype.  We have, however, ensured that the services/application layer is 100% stateless and is deployed 2 load balanced nodes.  This sets us up to implement dynamic horizontal scaling in the future without the need to modify application code.
 
 - [ ] 3. Resources are provisioned through an API
-> Not applicable for this prototype. It’s tied to scaling and so is not necessary for this prototype.
+> Not applicable for this prototype. It’s tied to scaling and so is not necessary for this prototype.  New builds of the application are, however, deployed as Docker containers via APIs.
 
 - [ ] 4. Resources are available in multiple regions
 > Not applicable for this prototype. Due to minimal resource requirements for the prototype, this isn’t necessary.
@@ -19,8 +19,8 @@ Our services should be deployed on flexible infrastructure, where resources can 
 - [x] 6. Static assets are served through a content delivery network
 > Not applicable for this prototype.
 
-- [ ] 7. Application is hosted on commodity hardware
-> Not applicable for this prototype. The application is hosted on Microsoft Azure.
+- [x] 7. Application is hosted on commodity hardware
+> The application is hosted on Microsoft Azure.  It is deployed in the form of Docker containers that can run on any commodity hardware.
 
 ##Key Questions
 1. Where is your service hosted?
@@ -33,7 +33,7 @@ Our services should be deployed on flexible infrastructure, where resources can 
 >
 
 4. What happens to your service when it experiences a surge in traffic or load?
->
+> The load balancer distributes requests across the two stateless application servers
 
 5. How much capacity is available in your hosting environment?
 >
@@ -60,7 +60,7 @@ Our services should be deployed on flexible infrastructure, where resources can 
 > Due to the limited scope of the prototype, the data set is mocked and can easily be reloaded if necessary.
 
 13. How often do you need to contact a person from your hosting provider to get resources or to fix an issue?
->
+> This has not been necessary.
 
 
 
