@@ -3,7 +3,7 @@ Using a government service shouldnâ€™t be stressful, confusing, or daunting. Itâ
 
 ##Checklist
 - [x]  1. Use a simple and flexible design style guide for the service. Use the U.S. Web Design Standards as a default
-> Used a design style guide based on U.S. Web Design Standard, 18F Content Guide, and Usability.gov ([Design Links](https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Links)).
+> Used a design style guide based on [U.S. Web Design Standard](https://standards.usa.gov), 18F Content Guide, and Usability.gov ([Design Links](https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Links)).  Our designs built upon the USWDS Illustratator files and our implementation uses the USWDS package from npm.  By leveraging these as much as possible, we were able to expedite design & development while providing an experience consistent with other modern government web apps.
 
 - [x]  2. Use the design style guide consistently for related digital services
 > We consistently applied our design style guide throughout the prototype.
@@ -12,13 +12,13 @@ Using a government service shouldnâ€™t be stressful, confusing, or daunting. Itâ
 > Our modern, minimalist design clearly identifies where they are on each step of the process by clearly highlighting the page in focus.  We made further refinements per the findings from user review of the high fidelity design.
 
 - [x]  4. Follow accessibility best practices to ensure all people can use the service
-> We made sure to comply with Section 508 of the Americans with Disabilities Act and WCAG 2.0, using tools like HTML Code Sniffer and Chrome Accessibility Tools.
+> We made sure to comply with Section 508 of the Americans with Disabilities Act and WCAG 2.0, using tools like [HTML_CodeSniffer](http://squizlabs.github.io/HTML_CodeSniffer) and Chrome Accessibility Tools.
 
 - [x]  5. Provide users with a way to exit and return later to complete the process
 > Some examples of user stories following this guidance: user story [Issue #49](https://github.com/kpmg-agile/ca-pqvp/issues/49).
 
 - [x]  6. Use language that is familiar to the user and easy to understand
-> Per the 18F Content Guide we made sure to use [Plain Language](https://pages.18f.gov/content-guide/plain-language/), and took user feedback to make sure we matched their understanding.  Additionally, the prototype was developed with localization support in mind using Pseudolocalization.
+> Per the 18F Content Guide we made sure to use [Plain Language](https://pages.18f.gov/content-guide/plain-language/), and took user feedback to make sure we matched their understanding.  Additionally, the prototype was developed with localization support in mind using [pseudolocalization](https://en.wikipedia.org/wiki/Pseudolocalization) so that the team can test how the application will act when localized prior to translations being created.
 
 - [x]  7. Use language and design consistently throughout the service, including online and offline touch points
 > We consistently applied our design style and language throughout the prototype.
