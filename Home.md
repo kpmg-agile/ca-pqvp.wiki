@@ -39,7 +39,11 @@ Click the links below to see the different Plays from the US Digital Services Pl
 We used an online tool for creating and sharing prototypes of our design (Cycle). Inline comments, meetings, and conversations drove iterations/improvement. 35 screens were represented within this prototype, with over 150 revisions through our iterative process.
 
 **d. Used at least a minimum of three (3) “user-centric design” techniques and/or tools**
+We used the following design techniques during this project:
+competitive offering analysis, user interviews, user personas, workflows, wireframes/design
 
+We used the following design tools during this project:
+Cycle, Sketch, Photoshop, Illustrator
 
 **e. Used GitHub to document code commits**
 
@@ -51,16 +55,16 @@ We used an online tool for creating and sharing prototypes of our design (Cycle)
 
 
 **h. Created or used a design style guide and/or a pattern library**
-We worked from the standards.gov style guide (https://standards.usa.gov/) in order to comply with Section 508 of the Americans with Disabilities Act and adhere to governmental best pracitces. 
+We worked from the standards.gov style guide (https://standards.usa.gov/) in order to comply with Section 508 of the Americans with Disabilities Act and adhere to governmental best practices. 
 
 **i. Performed usability tests with people**
 
 
 **j. Used an iterative approach, where feedback informed subsequent work or versions of the prototype**
-
+Inline comments, meetings, and conversations drove iterations/improvement through the design and development process. 35 screens were represented within the initial prototype, with over 150 revisions through our iterative process. Comments, regular meetings including industry experts and users drove the process.
 
 **k. Created a prototype that works on multiple devices, and presents a responsive design**
-We used Cycle to create prototypes for Computer, Tablet and Phone sized devices. We then tested those designs on various devices including laptop, desktop, iPads and phones. The technical team worked with design to create screens that worked seamlessly across these devices.
+We used Cycle to create prototypes for computer, tablet, and phone sized devices. We then tested those designs on various devices including laptop, desktop, iPads and phones. The technical team worked with design to create screens that worked seamlessly across these devices.
 
 **l. Used at least five (5) modern and open-source technologies, regardless of architectural layer (frontend, backend, etc.)**
 
