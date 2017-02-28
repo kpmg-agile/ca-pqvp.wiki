@@ -30,9 +30,10 @@ Click the links below to see the different Plays from the US Digital Services Pl
 ##Compliance with Requirements
 
 
-a. ☒ Assigned one (1) leader and gave that person authority and responsibility and held that person accountable for the quality of the prototype submitted;
+a. Assigned one (1) leader and gave that person authority and responsibility and held that person accountable for the quality of the prototype submitted;
 	Product Owner Ben Rogers is the (1) leader.
-b. ☒ Assembled a multidisciplinary and collaborative team that includes, at a minimum, five (5) of the labor categories as identified in Attachment B: PQVP DS-AD Labor Category Descriptions;
+<br>
+b.Assembled a multidisciplinary and collaborative team that includes, at a minimum, five (5) of the labor categories as identified in Attachment B: PQVP DS-AD Labor Category Descriptions;
 1. Product Manager – Ben Rogers
 2. Technical Architect – Nick Pierce, Sandeep Pedditi, Robert Levy
 3. Interaction Designer/User Researcher/Usability Tester – Ryan Lee
@@ -46,7 +47,7 @@ b. ☒ Assembled a multidisciplinary and collaborative team that includes, at a 
 11. Agile Coach – Matt Kwong, Ajay Gupta
 12. Business Analyst – Stacy Lee, Simon Chen
 13. Digital Performance Analyst
-
+<br>
 c. ☒ Understood what people needed, by including people in the prototype development and design process;
 	Interviewed Krishna Madallapalli, Phillip Kan, and Neil Magnuson as part of design and development process.
 https://github.com/kpmg-agile/ca-pqvp/wiki/User-Research
@@ -54,6 +55,7 @@ https://github.com/kpmg-agile/ca-pqvp/wiki/User-Research
 	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232
 	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233
 	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-Question-Template
+<br>
 d. ☒ Used at least a minimum of three (3) “user-centric design” techniques and/or tools;
 	We used multiple “user-centric design” tools including User Interviews, User Stories, User Personas, Workflow Diagrams, KPMG Cycle, and Usability Testing
 	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Research
