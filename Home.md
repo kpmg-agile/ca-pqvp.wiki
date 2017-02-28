@@ -33,7 +33,7 @@ Click the links below to see the different Plays from the US Digital Services Pl
 a. Assigned one (1) leader and gave that person authority and responsibility and held that person accountable for the quality of the prototype submitted;
 	Product Owner Ben Rogers is the (1) leader.
 <br>
-b.Assembled a multidisciplinary and collaborative team that includes, at a minimum, five (5) of the labor categories as identified in Attachment B: PQVP DS-AD Labor Category Descriptions;
+b.Assembled a multidisciplinary and collaborative team that includes, at a minimum, five (5) of the labor categories as identified in Attachment B: PQVP DS-AD Labor Category Descriptions;<br>
 1. Product Manager – Ben Rogers
 2. Technical Architect – Nick Pierce, Sandeep Pedditi, Robert Levy
 3. Interaction Designer/User Researcher/Usability Tester – Ryan Lee
@@ -49,30 +49,30 @@ b.Assembled a multidisciplinary and collaborative team that includes, at a minim
 13. Digital Performance Analyst
 <br>
 c. ☒ Understood what people needed, by including people in the prototype development and design process;
-	Interviewed Krishna Madallapalli, Phillip Kan, and Neil Magnuson as part of design and development process.
-https://github.com/kpmg-agile/ca-pqvp/wiki/User-Research
-	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231
-	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232
-	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233
-	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-Question-Template
+	Interviewed Krishna Madallapalli, Phillip Kan, and Neil Magnuson as part of design and development process.<br>
+https://github.com/kpmg-agile/ca-pqvp/wiki/User-Research<br>
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231<br>
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232<br>
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233<br>
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-Question-Template<br>
 <br>
 d. ☒ Used at least a minimum of three (3) “user-centric design” techniques and/or tools;
-	We used multiple “user-centric design” tools including User Interviews, User Stories, User Personas, Workflow Diagrams, KPMG Cycle, and Usability Testing
-	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Research
-	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231
-	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232
-	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233
-	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-Question-Template
-	https://github.com/kpmg-agile/ca-pqvp/wiki/Persona-Structure-(Draft-In-Process)
-e. ☒ Used GitHub to document code commits;
-	Our GitHub Repository: https://github.com/kpmg-agile/ca-pqvp
-f. ☒ Used Swagger to document the RESTful API, and provided a link to the Swagger API;
-	Started with RAML but converted to Swagger via a raml2swagger script
-	https://github.com/kpmg-agile/ca-pqvp/pull/71
-g. ☒ Complied with Section 508 of the Americans with Disabilities Act and WCAG 2.0;
+	We used multiple “user-centric design” tools including User Interviews, User Stories, User Personas, Workflow Diagrams, KPMG Cycle, and Usability Testing<br>
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Research<br>
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231<br>
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232<br>
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233<br>
+	https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-Question-Template<br>
+	https://github.com/kpmg-agile/ca-pqvp/wiki/Persona-Structure-(Draft-In-Process)<br>
+e. ☒ Used GitHub to document code commits;<br>
+	Our GitHub Repository: https://github.com/kpmg-agile/ca-pqvp<br>
+f. ☒ Used Swagger to document the RESTful API, and provided a link to the Swagger API;<br>
+	Started with RAML but converted to Swagger via a raml2swagger script<br>
+	https://github.com/kpmg-agile/ca-pqvp/pull/71<br>
+g. ☒ Complied with Section 508 of the Americans with Disabilities Act and WCAG 2.0;<br>
 	Incorporated standards from Usability.gov into our design, including Section 508 compliance
 https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Links
-h. ☒ Created or used a design style guide and/or a pattern library;
+h. ☒ Created or used a design style guide and/or a pattern library;<br>
 	Used a design style guide based on U.S. Web Design Standard, 18F Content Guide, and Usability.gov
 https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Links
 i. ☒ Performed usability tests with people;
