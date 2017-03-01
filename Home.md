@@ -20,7 +20,7 @@ The working prototype does not need to implement any authentication or authoriza
 4. Writer/Content Designer/Content Strategist – Cory Fritzsching, David Wolf
 5. Visual Designer – Ryan Lee
 6. Front End Web Developer – Casey Rayl, Nick Pierce, Robert Levy
-7. Backend Web Developer – Sandeep Pedditi
+7. Backend Web Developer – Sandeep Pedditi, Bhavesh Jain
 8. DevOps Engineer – Chris Robinson, Sikender Mohammed
 9. Security Engineer
 10. Delivery Manager
