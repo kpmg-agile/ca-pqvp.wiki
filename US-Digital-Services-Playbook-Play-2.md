@@ -9,7 +9,7 @@ We need to understand the different ways people will interact with our services,
 > Our Product Owner reviewed the results from our user research and added them as User Stories and Issues on the [Github Issues Board](https://github.com/kpmg-agile/ca-pqvp/issues). He then assigned complexity scores (points) to them and added them to planned sprints based on complexity and priority.
 
 - [x]  3. Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service
-> As mentioned above, the Product Owner used the user research findings to inform user stories and issues for the product backlog including those related to offline touch points.  For example, the user story [Issue #48](https://github.com/kpmg-agile/ca-pqvp/issues/48) for the system to provide delivery date estimates and user story [Issue #53](https://github.com/kpmg-agile/ca-pqvp/issues/53) for being able to review orders after an issue is discovered offline.
+> As mentioned above, the Product Owner used the user research findings to inform user stories and issues for the product backlog including those related to offline touch points.  For example, the user story ([Issue #48](https://github.com/kpmg-agile/ca-pqvp/issues/48)) for the system to provide delivery date estimates and user story ([Issue #53](https://github.com/kpmg-agile/ca-pqvp/issues/53)) for being able to review orders after an issue is discovered offline.
 
 - [x]  4. Develop metrics that will measure how well the service is meeting user needs at each step of the service
 > For this prototype, we measured this by user feedback during periodic usability testing.
