@@ -16,7 +16,7 @@ We need to understand the different ways people will interact with our services,
 
 ##Key Questions
 1. What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with?
-> Our users currently have to do everything from a desktop or laptop, so the responsive design of our prototype would allow our users to turn many of their offline touch points into online ones. For example, user story [Issue #55](https://github.com/kpmg-agile/ca-pqvp/issues/55) which is currently accomplished by emailing a developer.
+> Our users currently have to do everything from a desktop or laptop, so the responsive design of our prototype would allow our users to turn many of their offline touch points into online ones. For example, user story ([Issue #55](https://github.com/kpmg-agile/ca-pqvp/issues/55)) which is currently accomplished by emailing a developer.
 
 2. Where are user pain points in the current way people accomplish the task?
 > Some pain points that we identified were a difficult user interface and the requirement to export data to Microsoft Excel to do reporting. 
