@@ -18,7 +18,7 @@ We must begin digital projects by exploring and pinpointing the needs of the peo
 > Findings from users were shared in the next day's daily scrum meeting and then added to the [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) per the Product Owner's review.
 
 - [x]  6. Create a prioritized list of tasks the user is trying to accomplish, also known as "user stories"
-> User stories are logged in [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) as issues under the label “story”.  Additionally these stories are assigned points based on complexity and linked to the sprints for which they were planned.
+> User stories are logged in our [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/labels/story) as issues under the label “story”.  Additionally these stories are assigned points based on complexity and linked to the sprints for which they were planned.
 
 - [x]  7. As the digital service is being built, regularly test it with potential users to ensure it meets people’s needs
 > We used periodic usability testing sessions to make refinements to the user stories and designs.
