@@ -6,7 +6,7 @@ We need talented people working in government who have experience creating moder
 >       KPMG has developed high traffic digital services such as halowaypoint.com and gearsofwar.com for Microsoft. 
 
 - [x] 2. Member(s) of the team have experience designing mobile and web applications
->       KPMG has designed and developed 680 Digital experiences across mobile and web applications. The design and technical team members on this project have been working with KPMG Digital for over 5 years each and have extensive backgrounds in their respective fields  
+>       KPMG has designed and developed 680 Digital experiences across mobile and web applications. The design and technical >team members on this project have been working with KPMG Digital for over 5 years each and have extensive backgrounds in >their respective fields  
 
 - [x] 3. Member(s) of the team have experience using automated testing frameworks
 >
