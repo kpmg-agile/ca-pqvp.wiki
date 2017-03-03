@@ -40,9 +40,9 @@
     - [Admin App Map](https://github.com/kpmg-agile/ca-pqvp/wiki/App-Map-2-(Admin))
 - High fidelity design (February 20-24, 2017)
     - [Creation of Logo](https://github.com/kpmg-agile/ca-pqvp/wiki/Logo-Concepts)
-    - Usability test design with user interview participants
 - Finalize design
     - Test/retest
+    - Usability test design with user interview participants
 
 ***
 
