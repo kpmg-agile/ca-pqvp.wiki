@@ -9,7 +9,7 @@
 
 - Conduct field studies
     - Look at competitive offerings (February 9, 2017)
-    - [Completed, View Here](https://github.com/kpmg-agile/ca-pqvp/wiki/Competitive-Analysis)
+    - [Competitive Research](https://github.com/kpmg-agile/ca-pqvp/wiki/Competitive-Analysis)
     - User interviews (February 9, 2017)
     - [Participants](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-participants:)
     - [Interview #1](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231-(Auth))
