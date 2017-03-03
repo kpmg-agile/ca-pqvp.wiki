@@ -29,7 +29,7 @@ The working prototype does not need to implement any authentication or authoriza
 13. Digital Performance Analyst
 
 ### c. Understood what people needed, by including people in the prototype development and design process;
-> Identified [6 Users](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-participants:) to serve as interviewees, design reviewers, and usability testers. Their feedback at each iteration informed the goals of the next.
+> Identified [6 Users](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-participants:) to serve as interviewees, design reviewers, and usability testers. Their feedback at each iteration informed the goals of the next.  As design wireframes and full fidelity comps evolved, our users leveraged KPMG's proprietary [Cycle tool](https://www.youtube.com/watch?v=ExHlOl7m0U0) to provide ongoing feedback.  Cycle allows users to interact with design concept as "clickable prototypes" and provide comments to the design team in the form of annotations.
 
 ### d. Used at least a minimum of three (3) “user-centric design” techniques and/or tools;
 > We used multiple “user-centric design” tools including User Interviews ([#1](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231-(Auth))/[#2](https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232-(Admin))/[#3](https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233-(Auth))/[#4](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%234-(Admin))), [User Stories](https://github.com/kpmg-agile/ca-pqvp/labels/story), [User Personas](https://github.com/kpmg-agile/ca-pqvp/wiki/Persona-Structure-(Draft-In-Process)), Workflow Diagrams, KPMG Cycle, and [Usability Testing](https://github.com/kpmg-agile/ca-pqvp/wiki/Usability-Testing-Notes).
@@ -38,13 +38,13 @@ The working prototype does not need to implement any authentication or authoriza
 > Our [GitHub Repository](https://github.com/kpmg-agile/ca-pqvp).
 
 ### f. Used Swagger to document the RESTful API, and provided a link to the Swagger API;<br>
-> Started with RAML but converted to Swagger via a raml2swagger script ([Issue 71](https://github.com/kpmg-agile/ca-pqvp/pull/71))
+> Authored API specs in RAML and converted to Swagger via a raml2swagger script ([Issue 71](https://github.com/kpmg-agile/ca-pqvp/pull/71), [RAML spec](https://github.com/kpmg-agile/ca-pqvp/tree/master/raml), [RAML docs](https://jenkins.calproc.website/job/SIT/job/4_Gather_Reports/lastSuccessfulBuild/artifact/docs/raml/index.html), [Swagger Spec](https://github.com/kpmg-agile/ca-pqvp/tree/master/swagger), [SwaggerHub](https://app.swaggerhub.com/api/robertlevy/KPMG-Agile-CALPROC/1)).  In addition to authoring specs for RESTful APIs, our standard software approach heavily leverages tools that parse these specs.  This includes automatic code generation of mock services (so UI development can proceed before backend systems are ready), a NodeJS intercepter that validates requests/responses against schemas (to identify defects quickly), and client-side wrappers around the API (to expedite development).
 
 ### g. Complied with Section 508 of the Americans with Disabilities Act and WCAG 2.0;<br>
-> Incorporated standards from Usability.gov into our design, including Section 508 and WCAG 2.0 compliance. See [Design Links](https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Links) for more details on these standards.
+>  Incorporated standards from http://usability.gov and http://standards.usa.gov into our design, including Section 508 and WCAG 2.0 compliance. See [Design Links](https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Links) for more details on these standards.  By leveraging accessibility-optimized npm packages including USWDS and Bootstrap, issues were minimized.  Testing was performed with two tools, [Chrome Accessibility extension](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb?hl=en) and (HTML_CodeSniffer)[http://squizlabs.github.io/HTML_CodeSniffer/].  All errors (and appropriate warnings) identified by these tools were promptly addressed.
 
 ### h. Created or used a design style guide and/or a pattern library;<br>
-> Used a design style guide based on U.S. Web Design Standard, 18F Content Guide, and Usability.gov.  See [Design Links](https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Links) for more details on these standards.
+> Used a design style guide based on U.S. Web Design Standard, 18F Content Guide, and Usability.gov.  See [Design Links](https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Links) for more details on these standards.  The USWDS npm package is heavily utilized in our implementation.
 
 ### i. Performed usability tests with people;
 > Find more details in our [Design Plan](https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Plan) and our [Usability Test Notes](https://github.com/kpmg-agile/ca-pqvp/wiki/Usability-Testing-Notes).
@@ -63,13 +63,12 @@ The working prototype does not need to implement any authentication or authoriza
 * NodeJS 7.5 – 1/31/2017
 * Neo4j 3.0 - 4/26/2016
 * Docker 1.13.1 – 2/8/2017
-* RAML 1.0 – 9/24/2016
 
 ### m. Deployed the prototype on an Infrastructure as a Service (IaaS) or Platform as Service (PaaS) provider, and indicated which provider they used;
 > Prototype is deployed on Microsoft Azure in an IaaS configuration.
 
 ### n. Developed automated unit tests for their code;
-> Developed unit tests using Jasmine, Karma, and Protractor.
+> Developed unit tests using Jasmine, Karma, Protractor, and ESLint.  Reports are made available (from Jenkins)[https://jenkins.calproc.website/job/SIT/job/4_Gather_Reports/lastSuccessfulBuild/artifact/reports/index.html].
 
 ### o. Setup or used a continuous integration system to automate the running of tests and continuously deployed their code to their IaaS or PaaS provider;
 > We’ve setup a continuous integration system using Jenkins and Github to automatically run tests and deploy code to Azure ([Issue #70](https://github.com/kpmg-agile/ca-pqvp/issues/70))
@@ -78,7 +77,7 @@ The working prototype does not need to implement any authentication or authoriza
 > Github was used to track and control changes to the source code (Our [GitHub Repository](https://github.com/kpmg-agile/ca-pqvp)).
 
 ### q. Setup or used continuous monitoring;
-> We are using Nagios and Azure built-in tools for continuous monitoring.
+> We are using Nagios, GoAccess, and Azure built-in tools for continuous monitoring.
 
 ### r. Deployed their software in an open source container, such as Docker (i.e., utilized operating-system-level virtualization);
 > We are using Docker for operating system-level virtualization.
