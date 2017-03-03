@@ -17,14 +17,14 @@ We need talented people working in government who have experience creating moder
 - [x] 5. Member(s) of the team have experience securing digital services
 >
 
-- [x] 6. A Federal contracting officer is on the internal team if a third party will be used for development work
->
+- [ ] 6. A Federal contracting officer is on the internal team if a third party will be used for development work
+> Not applicable for this prototype.
 
-- [x] 7. A Federal budget officer is on the internal team or is a partner
->
+- [ ] 7. A Federal budget officer is on the internal team or is a partner
+> Not applicable for this prototype.
 
-- [x] 8. The appropriate privacy, civil liberties, and/or legal advisor for the department or agency is a partner
->
+- [ ] 8. The appropriate privacy, civil liberties, and/or legal advisor for the department or agency is a partner
+> Not applicable for this prototype.
 
 ##Key Questions
 No Questions.
