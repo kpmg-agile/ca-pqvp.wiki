@@ -13,10 +13,10 @@ Our services should be deployed on flexible infrastructure, where resources can 
 - [ ] 4. Resources are available in multiple regions
 > Not applicable for this prototype. Due to minimal resource requirements for the prototype, this isn’t necessary.
 
-- [ ] 5. We only pay for resources we use
+- [x] 5. We only pay for resources we use
 > We only pay for the Virtual Machines which are running via Microsoft Azure.
 
-- [x] 6. Static assets are served through a content delivery network
+- [ ] 6. Static assets are served through a content delivery network
 > Not applicable for this prototype.
 
 - [x] 7. Application is hosted on commodity hardware
