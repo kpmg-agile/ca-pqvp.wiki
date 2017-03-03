@@ -9,13 +9,13 @@ We need talented people working in government who have experience creating moder
 >KPMG has designed and developed 680 Digital experiences across mobile and web applications. The design and technical team members on this project have been working with KPMG Digital for over 5 years each and have extensive backgrounds in their respective fields  
 
 - [x] 3. Member(s) of the team have experience using automated testing frameworks
->
+> Members of the team are experienced using the testing tools employed for this prototype (e.g. Karma, Protractor, ESlint, and Istanbul).
 
 - [x] 4. Member(s) of the team have experience with modern development and operations (DevOps) techniques like continuous integration and continuous deployment
->
+> Members of the team are experienced using the DevOps tools employed for this prototype (e.g. Jenkins and Docker).
 
 - [x] 5. Member(s) of the team have experience securing digital services
->
+> Members of the team have previous experience securing digital services using OWASP leading practices and a variety of security testing tools and techniques.
 
 - [ ] 6. A Federal contracting officer is on the internal team if a third party will be used for development work
 > Not applicable for this prototype.
