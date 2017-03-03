@@ -19,13 +19,13 @@ Today, developers write automated scripts that can verify thousands of scenarios
 
 ##Key Questions
 1. What percentage of the code base is covered by automated tests?
-> Istanbul is used to measure and report this information.  These reports are captured as a Jenkins artifacts for each build.
+> Istanbul is used to measure and report this information.  These reports are captured as a Jenkins artifacts for each build. For future sprints we plan to improve the current coverage score reported by Istanbul.
 
 2. How long does it take to build, test, and deploy a typical bug fix?
-> Not including the Technical Architect approval that must occur, an automated build, test, and deploy to Development Environment takes about twenty minutes.
+> Not including the Technical Architect approval that must occur, an automated build, test, and deploy to the Development Environment takes about twenty minutes.
 
 3. How long does it take to build, test, and deploy a new feature into production?
-> Not including the Product Owner approval that must occur, an automated build, test, and deploy to Production takes about twenty minutes.
+> Not including the Product Manager approval that must occur, an automated build, test, and deploy to Production takes about twenty minutes.
 
 4. How frequently are builds created?
 > As part of our Continuous Integration process, a build is created every time a developer commits code.
@@ -43,7 +43,7 @@ Today, developers write automated scripts that can verify thousands of scenarios
 > Not evaluated as part of this prototype.
 
 9. How does the service perform when you exceed the expected target usage volume? Does it degrade gracefully or catastrophically?
-> 
+> The team is monitoring usage volume in real-time using Nagios alerts which would give the team time to take corrective action. For the purposes of the prototype, however, a graceful fail-over mechanism has not been implemented.  This would be a target for a future sprint.
 
 10. What is your scaling strategy when demand increases suddenly?
 > The Docker container can be deployed to additional machines and registered with the load balancer & monitoring systems
