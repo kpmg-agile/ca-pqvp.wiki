@@ -1,0 +1,3 @@
+![https://raw.githubusercontent.com/kpmg-agile/ca-pqvp/812d49811080003c6adb747623899115fbbc58b6/design_assets/paper_prototype_1.png](https://raw.githubusercontent.com/kpmg-agile/ca-pqvp/812d49811080003c6adb747623899115fbbc58b6/design_assets/paper_prototype_1.png)
+
+![https://raw.githubusercontent.com/kpmg-agile/ca-pqvp/812d49811080003c6adb747623899115fbbc58b6/design_assets/paper_prototype_2.png](https://raw.githubusercontent.com/kpmg-agile/ca-pqvp/812d49811080003c6adb747623899115fbbc58b6/design_assets/paper_prototype_2.png)
