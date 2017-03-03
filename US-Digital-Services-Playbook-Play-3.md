@@ -34,7 +34,7 @@ Using a government service shouldn’t be stressful, confusing, or daunting. It�
 > English and Spanish, but with the foundation to expand due to our use of Pseudolocalization.
 
 4. If a user needs help while using the service, how do they go about getting it?
-> We have created a PDF guide which the user can download to get additional help using the service.
+> We have created a PDF guides which the user can download to get additional help using the service ([Admin User Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/admin_guide.pdf) and [Authorized User Guide](https://github.com/kpmg-agile/ca-pqvp/blob/master/user_guide.pdf)).
 
 5. How does the service’s design visually relate to other government services?
 > Since we used a design style guide based on U.S. Web Design Standard, 18F Content Guide, and Usability.gov ([Design Links](https://github.com/kpmg-agile/ca-pqvp/wiki/Design-Links)) the visual design fits with any services that follow those same standards.
