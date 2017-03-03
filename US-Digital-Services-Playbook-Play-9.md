@@ -5,13 +5,13 @@ Our services should be deployed on flexible infrastructure, where resources can 
 > Not applicable for this prototype. On demand resource provisioning isn’t necessary for the prototype.
 
 - [ ] 2. Resources scale based on real-time user demand
-> Not applicable for this prototype. Scaling is not required for the prototype.  We have, however, ensured that the services/application layer is 100% stateless and is deployed to load balanced nodes -- production utilizing 4 web tier nodes.  This sets us up to implement dynamic horizontal scaling in the future without the need to modify application code.
+> Not applicable for this prototype. Scaling is not required for the prototype.  We have, however, set up the services/application layer to be 100% stateless and deployed to load balanced nodes -- production utilizing 4 web tier nodes.  This sets us up to implement dynamic horizontal scaling in the future without the need to modify application code.
 
 - [ ] 3. Resources are provisioned through an API
-> Not applicable for this prototype. It’s tied to scaling and so is not necessary for this prototype.  New builds of the application are, however, deployed as Docker containers via APIs.
+> Not applicable for this prototype. It is tied to scaling and so is not necessary for this prototype.  New builds of the application are, however, deployed as Docker containers via APIs.
 
-- [ ] 4. Resources are available in multiple regions
-> Not applicable for this prototype. Due to minimal resource requirements for the prototype, this isn’t necessary.
+- [x] 4. Resources are available in multiple regions
+> Multiple regions not deployed, but we have the capability to do so using Microsoft Azure.
 
 - [x] 5. We only pay for resources we use
 > We only pay for the Virtual Machines which are running via Microsoft Azure.
