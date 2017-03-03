@@ -17,7 +17,7 @@ At every stage of a project, we should measure how well our service is working f
 > We are using Nagios to perform automated alerts based on monitoring results. Nagios can send alerts when critical infrastructure components fail and recover, providing administrators with notice of important events via email, SMS, or custom script.
 
 - [ ] 5. Track concurrent users in real-time, and monitor user behaviors in the aggregate to determine how well the service meets user needs
-> We have a backlog item to track integration with Google Analytics for this capability (#73)[https://github.com/kpmg-agile/ca-pqvp/issues/73]
+> We have a backlog item to track integration with Google Analytics for this capability ([Issue #73](https://github.com/kpmg-agile/ca-pqvp/issues/73))
 
 - [x] 6. Publish metrics internally
 > Nagios has comprehensive monitoring dashboard for those with access, and reports and alerts for sending metrics to internal users as necessary.
