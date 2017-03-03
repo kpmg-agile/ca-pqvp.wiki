@@ -29,8 +29,11 @@
 **Design (February 16-24)**
 - Initial design (February 16-17)
     - Create workflows
+    - [Shop Workflow](https://github.com/kpmg-agile/ca-pqvp/wiki/Workflow-(Shop))
+    - [Admin Workflow](https://github.com/kpmg-agile/ca-pqvp/wiki/Workflow-(Admin))
         - Conduct walkthroughs with team
-    - Create wireframes
+    - Create Paper Prototypes
+    - [Paper Prototypes](https://github.com/kpmg-agile/ca-pqvp/wiki/Paper-Prototyping)
         - Conduct walkthroughs with team
 - High fidelity design (February 20-24, 2017)
     - Usability test design with user interview participants
