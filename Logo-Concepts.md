@@ -1,1 +1,3 @@
 ![https://cloud.githubusercontent.com/assets/25646919/22888772/e0fa7550-f1d4-11e6-9952-ddd1cd54bfe1.png](https://cloud.githubusercontent.com/assets/25646919/22888772/e0fa7550-f1d4-11e6-9952-ddd1cd54bfe1.png)
+
+![https://raw.githubusercontent.com/kpmg-agile/ca-pqvp/812d49811080003c6adb747623899115fbbc58b6/design_assets/logo_creation.png](https://raw.githubusercontent.com/kpmg-agile/ca-pqvp/812d49811080003c6adb747623899115fbbc58b6/design_assets/logo_creation.png)
