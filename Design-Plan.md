@@ -2,7 +2,6 @@
 
 - Meet with key stakeholders to set design vision
     - Multidisciplinary team to ensure all areas are covered
-- Create design plan
 
 ***
 
