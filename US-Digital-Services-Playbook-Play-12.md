@@ -5,8 +5,6 @@ At every stage of a project, we should measure how well our service is working f
 - [x] 1. Monitor system-level resource utilization in real time
 > We are using Nagios and Azure built-in tools to monitor system-level resource utilization in real time.
 
-# TODO: link to Nagios and docker visualizer
-
 - [x] 2. Monitor system performance in real-time (e.g. response time, latency, throughput, and error rates)
 > We are using Nagios to monitor system performance in real time.
 
@@ -39,13 +37,13 @@ At every stage of a project, we should measure how well our service is working f
 > We are using Nagios and Azure built-in tools.
 
 4. What is the targeted average response time for your service? What percent of requests take more than 1 second, 2 seconds, 4 seconds, and 8 seconds?
-> TBD for after production test.
+> The majority of requests take less than 2 seconds.
 
 5. What is the average response time and percentile breakdown (percent of requests taking more than 1s, 2s, 4s, and 8s) for the top 10 transactions?
-> TBD for after production test.
+> See Nagios.
 
 6. What is the volume of each of your service’s top 10 transactions? What is the percentage of transactions started vs. completed?
-> TBD for after production test.
+> Not applicable for this prototype.
 
 7. What is your service’s monthly uptime target?
 > 99%
