@@ -18,7 +18,7 @@ Using a government service shouldnâ€™t be stressful, confusing, or daunting. Itâ
 > Some examples of user stories following this guidance: user story [Issue #49](https://github.com/kpmg-agile/ca-pqvp/issues/49).
 
 - [x]  6. Use language that is familiar to the user and easy to understand
-> Per the 18F Content Guide we made sure to use [Plain Language](https://pages.18f.gov/content-guide/plain-language/), and took user feedback to make sure we matched their understanding.  Additionally, the prototype was developed with localization support in mind using [pseudolocalization](https://en.wikipedia.org/wiki/Pseudolocalization) so that the team can test how the application will act when localized prior to translations being created.
+> Per the 18F Content Guide we made sure to use [Plain Language](https://pages.18f.gov/content-guide/plain-language/), and took user feedback to make sure we matched their understanding.  Additionally, the prototype was developed with localization support in mind using [pseudolocalization](https://en.wikipedia.org/wiki/Pseudolocalization) so that the team can test how the application will act when localized prior to translations being created. We also implemented Spanish translation.
 
 - [x]  7. Use language and design consistently throughout the service, including online and offline touch points
 > We consistently applied our design style and language throughout the prototype.
@@ -31,7 +31,7 @@ Using a government service shouldnâ€™t be stressful, confusing, or daunting. Itâ
 > Per the 18F Content Guide we made sure to use [Plain Language](https://pages.18f.gov/content-guide/plain-language/), and took user feedback to make sure we matched their understanding.  Additionally, the prototype was developed with localization support in mind using Pseudolocalization.
 
 3. What languages is your service offered in?
-> English, but with the foundation to expand due to our use of Pseudolocalization.
+> English and Spanish, but with the foundation to expand due to our use of Pseudolocalization.
 
 4. If a user needs help while using the service, how do they go about getting it?
 > We have created a PDF guide which the user can download to get additional help using the service.
