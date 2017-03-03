@@ -9,7 +9,13 @@
 
 - Conduct field studies
     - Look at competitive offerings (February 9, 2017)
+    - [Completed, View Here](https://github.com/kpmg-agile/ca-pqvp/wiki/Competitive-Analysis)
     - User interviews (February 9, 2017)
+    - [Participants](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-participants:)
+    - [Interview #1](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231-(Auth))
+    - [Interview #2](https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232-(Admin))
+
+
 - Creation of user personas from interviews (February 13-14, 2017)
     - Conduct walkthroughs with team
 
