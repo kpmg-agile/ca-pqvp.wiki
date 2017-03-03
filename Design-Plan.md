@@ -11,8 +11,7 @@
     - Look at competitive offerings (February 9, 2017)
     - User interviews (February 9, 2017)
 - Creation of user personas from interviews (February 13-14, 2017)
-- Create user scenarios (February 15, 2017)
-    - Document user scenarios from analysis and interviews
+        - Conduct walkthroughs with team
 
 
 ***
@@ -23,6 +22,7 @@
 - Brainstorming
 - Initial design (February 16-17)
     - Create workflows
+        - Conduct walkthroughs with team
     - Create wireframes
         - Conduct walkthroughs with team
 - High fidelity design (February 20-24, 2017)
