@@ -2,31 +2,31 @@
 We should use an incremental, fast-paced style of software development to reduce the risk of failure. We want to get working software into users’ hands as early as possible to give the design and development team opportunities to adjust based on user feedback about the service. A critical capability is being able to automatically test and deploy the service so that new features can be added often and be put into production easily.
 
 ##Checklist
-1. Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed
+- [x] 1. Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed
 > For the prototype we had a deadline of less than one month to deliver a minimum viable product, so the deployed prototype is that MVP.
 
-2. Run usability tests frequently to see how well the service works and identify improvements that should be made
+- [x] 2. Run usability tests frequently to see how well the service works and identify improvements that should be made
 > We used periodic usability testing sessions to make refinements to the user stories and designs. The findings from these sessions were then assigned and implemented in our three sprints.
 
-3. Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools
+- [x] 3. Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools
 > We have a skilled team dispersed across 3 time zones, communicating and coordinating using Github, Slack, SharePoint, Email, and Phone.  We have daily scrum meetings, weekly sprint reviews (the planned sprint interval), and organize additional coordination meetings as needed.
 
-4. Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners
+- [x] 4. Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners
 > Our core prototype team is the twelve people listed on this [Roles and Responsibilities wiki page](https://github.com/kpmg-agile/ca-pqvp/wiki/Roles-&-Responsibilities). We identified one product owner and one agile coach (scrum master) to reduce unnecessary overhead per Scrum framework.
 
-5. Release features and improvements multiple times each month
+- [x] 5. Release features and improvements multiple times each month
 > For the prototype we had a deadline of less than one month to deliver a minimum viable product, but in that one month we planned three sprints to release features and improvements.
 
-6. Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog”
+- [x] 6. Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog”
 > We used the [Github Issues board](https://github.com/kpmg-agile/ca-pqvp/issues) to track features and bugs per the Product Owner's definition.
 
-7. Use a source code version control system
+- [x] 7. Use a source code version control system
 > We used git via Github as our source code version control system.
 
-8. Give the entire project team access to the issue tracker and version control system
+- [x] 8. Give the entire project team access to the issue tracker and version control system
 > The entire prototype team has access to the Github repository and issues board.
 
-9. Use code reviews to ensure quality
+- [x] 9. Use code reviews to ensure quality
 > We identified technical architect Robert Levy's code review as part of our [Definition of Done](https://github.com/kpmg-agile/ca-pqvp/wiki/Definition-Of-Done-(DOD)). In addition, additional code reviewers were assigned as necessary during development process.
 
 ##Key Questions
