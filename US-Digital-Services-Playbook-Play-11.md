@@ -36,7 +36,7 @@ The following checklist provides a starting point, but teams should work closely
 > Due to the limited scope of the prototype, no personal information is collected.
 
 5. How and how often is the service tested for security vulnerabilities?
-> TBD
+> Not applicable for this prototype.
 
 6. How can someone from the public report a security issue?
 > Not expected for this prototype however GitHub issues and/or Pull Requests may be submitted.
