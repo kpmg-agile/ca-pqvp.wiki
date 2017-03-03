@@ -35,6 +35,9 @@
     - Create Paper Prototypes
     - [Paper Prototypes](https://github.com/kpmg-agile/ca-pqvp/wiki/Paper-Prototyping)
         - Conduct walkthroughs with team
+    - Create Application Maps
+    - [Auth User App Map](https://github.com/kpmg-agile/ca-pqvp/wiki/App-Map-%231-(User))
+    - [Admin App Map](https://github.com/kpmg-agile/ca-pqvp/wiki/App-Map-2-(Admin))
 - High fidelity design (February 20-24, 2017)
     - Usability test design with user interview participants
 - Finalize design
