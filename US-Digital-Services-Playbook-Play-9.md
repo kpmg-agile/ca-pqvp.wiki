@@ -5,7 +5,7 @@ Our services should be deployed on flexible infrastructure, where resources can 
 > Not applicable for this prototype. On demand resource provisioning isn’t necessary for the prototype.
 
 - [ ] 2. Resources scale based on real-time user demand
-> Not applicable for this prototype. Scaling is not required for the prototype.  We have, however, ensured that the services/application layer is 100% stateless and is deployed 2 load balanced nodes.  This sets us up to implement dynamic horizontal scaling in the future without the need to modify application code.
+> Not applicable for this prototype. Scaling is not required for the prototype.  We have, however, ensured that the services/application layer is 100% stateless and is deployed to load balanced nodes -- production utilizing 4 web tier nodes.  This sets us up to implement dynamic horizontal scaling in the future without the need to modify application code.
 
 - [ ] 3. Resources are provisioned through an API
 > Not applicable for this prototype. It’s tied to scaling and so is not necessary for this prototype.  New builds of the application are, however, deployed as Docker containers via APIs.
@@ -30,34 +30,34 @@ Our services should be deployed on flexible infrastructure, where resources can 
 > Using Microsoft Azure for IaaS, the hardware is managed by Microsoft.
 
 3. What is the demand or usage pattern for your service?
->
+> Not applicable for this prototype.
 
 4. What happens to your service when it experiences a surge in traffic or load?
-> The load balancer distributes requests across the two stateless application servers
+> The load balancer distributes requests across the stateless application servers
 
 5. How much capacity is available in your hosting environment?
->
+> Azure provides the capabilities to expand as needed.
 
 6. How long does it take you to provision a new resource, like an application server?
->
+> About 30 minutes.  Our web application is package and ready to be loaded into docker as soon as it is running.
 
 7. How have you designed your service to scale based on demand?
->
+> Our current design utilizes load balancers and docker swarm. As requirements grow for the service, machines could be added or removed from the swarm.
 
 8. How are you paying for your hosting infrastructure (e.g., by the minute, hourly, daily, monthly, fixed)?
->
+> We are charged for compute usage, storage use, and bandwidth.
 
 9. Is your service hosted in multiple regions, availability zones, or data centers?
->
+> Our production environment utilizes availability sets ensuring that our application tier is protected in event of failures.
 
 10. In the event of a catastrophic disaster to a datacenter, how long will it take to have the service operational?
->
+> Our application can be deployed quickly to new servers; setup for the application tier, due to the utilization of Docker, is minimal.
 
 11. What would be the impact of a prolonged downtime window?
->
+> Our production region has fail over capabilities. If a web tier node experienced a prolonged downtime window, impact would be minimal as there are three other web tier nodes being utilized.
 
 12. What data redundancy do you have built into the system, and what would be the impact of a catastrophic data loss?
-> Due to the limited scope of the prototype, the data set is mocked and can easily be reloaded if necessary.
+> Due to the limited scope of the prototype, the data set is mocked and can easily be reloaded if necessary. For a live system we would be able to replicate data as defined by requirements.
 
 13. How often do you need to contact a person from your hosting provider to get resources or to fix an issue?
 > This has not been necessary.
