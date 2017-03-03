@@ -10,7 +10,7 @@
 - Conduct field studies
     - Look at competitive offerings (February 9, 2017)
     - User interviews (February 9, 2017)
-- Creation of user personas from interviews (February 13-14, 2017)
+- Creation of user personas from interviews (February 13-14, 2017)<br>
         - Conduct walkthroughs with team
 
 
