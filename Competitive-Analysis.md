@@ -24,4 +24,5 @@ https://cloud.oracle.com/en_US/procurement-cloud
 
 [Ariba](https://drive.google.com/open?id=0B7bVg2n2__lvb3dobjVrc296RnM)
 
+Print outs for review:
 ![](https://raw.githubusercontent.com/kpmg-agile/ca-pqvp/812d49811080003c6adb747623899115fbbc58b6/design_assets/Competitve_Analysis.png)
