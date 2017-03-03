@@ -37,7 +37,7 @@ When we collaborate in the open and publish our data publicly, we can improve Go
 > The API is documented using RAML and Swagger API, and is currently only used internally by our prototype. Consult the documentation for more details about the capabilities it provides.
 
 3. If the codebase has not been released under an open source license, explain why.
-> TBD
+> 
 
 4. What components are made available to the public as open source?
 > All components are available as open source to the public via our [Github repository](https://github.com/kpmg-agile/ca-pqvp).
