@@ -14,9 +14,12 @@
     - [Participants](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-participants:)
     - [Interview #1](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%231-(Auth))
     - [Interview #2](https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%232-(Admin))
-
+    - [Interview #3](https://github.com/kpmg-agile/ca-pqvp/wiki/User-interview-%233-(Auth))
+    - [Interview #4](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%234-(Admin))
 
 - Creation of user personas from interviews (February 13-14, 2017)
+    - [Persona #1](https://github.com/kpmg-agile/ca-pqvp/wiki/Persona-%231-(Admin))
+    - [https://github.com/kpmg-agile/ca-pqvp/wiki/Persona-%232-(User)](Persona #2)
     - Conduct walkthroughs with team
 
 
@@ -24,8 +27,6 @@
 
 
 **Design (February 16-24)**
-
-- Brainstorming
 - Initial design (February 16-17)
     - Create workflows
         - Conduct walkthroughs with team
