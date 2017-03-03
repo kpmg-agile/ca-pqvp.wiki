@@ -25,7 +25,7 @@ We must begin digital projects by exploring and pinpointing the needs of the peo
 
 ##Key Questions
 1. Who are your primary users?
-> Our primary users have one of two roles (1) Authorized User and (2) Authorized Administrative User. 
+> Our primary users have one of two roles (1) Authorized User and (2) Authorized Administrative User.<br>
 <img src="https://raw.githubusercontent.com/kpmg-agile/ca-pqvp/812d49811080003c6adb747623899115fbbc58b6/design_assets/Persona_1.png" width="400">
 <img src="https://github.com/kpmg-agile/ca-pqvp/blob/master/design_assets/Persona_2.png" width="400">
 
