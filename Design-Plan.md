@@ -18,8 +18,8 @@
     - [Interview #4](https://github.com/kpmg-agile/ca-pqvp/wiki/User-Interview-%234-(Admin))
 
 - Creation of user personas from interviews (February 13-14, 2017)
-    - [Persona #1](https://github.com/kpmg-agile/ca-pqvp/wiki/Persona-%231-(Admin))
-    - [https://github.com/kpmg-agile/ca-pqvp/wiki/Persona-%232-(User)](Persona #2)
+    - [Persona #1 (Admin)](https://github.com/kpmg-agile/ca-pqvp/wiki/Persona-%231-(Admin))
+    - [Persona #2 (User)](https://github.com/kpmg-agile/ca-pqvp/wiki/Persona-%232-(User))
     - Conduct walkthroughs with team
 
 
